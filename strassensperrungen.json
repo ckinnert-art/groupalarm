@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T04:08:21+00:00",
+ "stand": "2026-11-30T16:06:03+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -9,6 +9,17 @@
    "plz": "23562",
    "teil": "St. Jürgen",
    "dates": "13.11.2026 bis 5.12.2026",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.84375,
+   "lng": 10.69874
+  },
+  {
+   "id": 6243,
+   "title": "Adalbert-Stifter-Straße 5-11",
+   "status": "aktuell",
+   "plz": "23562",
+   "teil": "St. Jürgen",
+   "dates": "16.11.2026 bis 5.12.2026",
    "wirkung": "Fahrbahnverengung",
    "lat": 53.84375,
    "lng": 10.69874
@@ -168,6 +179,17 @@
    "lng": 10.73652
   },
   {
+   "id": 6157,
+   "title": "Brockesstraße 32",
+   "status": "aktuell",
+   "plz": "23554",
+   "teil": "St. Lorenz-Nord",
+   "dates": "13.11.2026 bis 4.12.2026",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.87654,
+   "lng": 10.67515
+  },
+  {
    "id": 6190,
    "title": "Brömbsenstraße 25 + St.-Jürgen-Ring 1-3 (Stichstraße)",
    "status": "aktuell",
@@ -278,6 +300,17 @@
    "lng": 10.69786
   },
   {
+   "id": 6245,
+   "title": "Ebner-Eschenbach-Straße 33",
+   "status": "geplant",
+   "plz": "23562",
+   "teil": "St. Jürgen",
+   "dates": "3.12.2026 bis 18.12.2026",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.84292,
+   "lng": 10.69708
+  },
+  {
    "id": 6172,
    "title": "Eichenweg 24",
    "status": "aktuell",
@@ -287,6 +320,17 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.90076,
    "lng": 10.74201
+  },
+  {
+   "id": 6239,
+   "title": "Elswigstraße 96 bis zur Kreuzung Kastanienallee",
+   "status": "aktuell",
+   "plz": "23562",
+   "teil": "St. Jürgen",
+   "dates": "16.11.2026 bis 19.2.2027",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.8449,
+   "lng": 10.70417
   },
   {
    "id": 5978,
@@ -377,6 +421,17 @@
    "lng": 10.66141
   },
   {
+   "id": 6242,
+   "title": "Gerty-Cori-Straße",
+   "status": "geplant",
+   "plz": "23562",
+   "teil": "St. Jürgen",
+   "dates": "7.12.2026 bis 7.12.2026",
+   "wirkung": "Vollsperrung",
+   "lat": 51.07208,
+   "lng": 6.891898
+  },
+  {
    "id": 6080,
    "title": "Große Kiesau 9",
    "status": "aktuell",
@@ -397,6 +452,17 @@
    "wirkung": "Vollsperrung",
    "lat": 53.82432,
    "lng": 10.59836
+  },
+  {
+   "id": 6248,
+   "title": "Im Brunskroog / Waldhusener Weg /Travemünder Landstraße bis Einmündung Kirchplatz",
+   "status": "geplant",
+   "plz": "23569",
+   "teil": "Kücknitz",
+   "dates": "7.12.2026 bis 18.12.2026",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.90807,
+   "lng": 10.79602
   },
   {
    "id": 6128,
@@ -487,6 +553,17 @@
    "lng": 10.68885
   },
   {
+   "id": 6247,
+   "title": "Konrad-Adenauer-Straße 7",
+   "status": "geplant",
+   "plz": "23558",
+   "teil": "St. Lorenz-Süd",
+   "dates": "8.12.2026 bis 10.12.2026",
+   "wirkung": "Vollsperrung",
+   "lat": 53.86865,
+   "lng": 10.67335
+  },
+  {
    "id": 6220,
    "title": "Kreuzungsbereich Beckergrube / Kupferschmiedestraße / Fünfhausen / Breite Straße",
    "status": "aktuell",
@@ -529,6 +606,17 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.82157,
    "lng": 10.65379
+  },
+  {
+   "id": 6241,
+   "title": "Lindwurmstraße und Am Krautacker",
+   "status": "geplant",
+   "plz": "23570",
+   "teil": "Travemünde",
+   "dates": "2.12.2026 bis 10.12.2026",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.95684,
+   "lng": 10.84524
   },
   {
    "id": 6208,
@@ -740,6 +828,17 @@
    "lng": 10.63184
   },
   {
+   "id": 6237,
+   "title": "Ostpreußenring 249a - 255",
+   "status": "geplant",
+   "plz": "23569",
+   "teil": "Kücknitz",
+   "dates": "7.12.2026 bis 1.2.2027",
+   "wirkung": "Vollsperrung",
+   "lat": 53.92318,
+   "lng": 10.81832
+  },
+  {
    "id": 6235,
    "title": "Otternweg",
    "status": "aktuell",
@@ -771,6 +870,17 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.85331,
    "lng": 10.71225
+  },
+  {
+   "id": 6240,
+   "title": "Redderkoppel",
+   "status": "geplant",
+   "plz": "23569",
+   "teil": "Kücknitz",
+   "dates": "2.12.2026 bis 4.12.2026",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.91194,
+   "lng": 10.808
   },
   {
    "id": 5931,
@@ -927,6 +1037,17 @@
    "lng": 10.67862
   },
   {
+   "id": 6244,
+   "title": "Voßwinkel",
+   "status": "aktuell",
+   "plz": "23560",
+   "teil": "St. Jürgen",
+   "dates": "16.11.2026 bis 18.12.2026",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.83655,
+   "lng": 10.6764
+  },
+  {
    "id": 6223,
    "title": "Waldhusener Weg",
    "status": "aktuell",
@@ -969,6 +1090,17 @@
    "wirkung": "Vollsperrung",
    "lat": 53.86395,
    "lng": 10.65577
+  },
+  {
+   "id": 6246,
+   "title": "Wiesengrund 29",
+   "status": "geplant",
+   "plz": "23562",
+   "teil": "St. Jürgen",
+   "dates": "8.12.2026 bis 25.12.2026",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.83224,
+   "lng": 10.72434
   },
   {
    "id": 5979,

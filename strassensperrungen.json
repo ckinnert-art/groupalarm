@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T22:51:46+00:00",
+ "stand": "2026-11-30T04:08:21+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -60,7 +60,7 @@
   {
    "id": 6225,
    "title": "An den Schießständen",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23566",
    "teil": "St. Gertrud",
    "dates": "30.11.2026 bis 22.12.2026",
@@ -126,7 +126,7 @@
   {
    "id": 6234,
    "title": "Beidendorfer Hauptstraße",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23560",
    "teil": "St. Jürgen",
    "dates": "30.11.2026 bis 11.12.2026",
@@ -346,7 +346,7 @@
   {
    "id": 6227,
    "title": "Fregattenstrasse",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23588",
    "teil": "Buntekuh",
    "dates": "30.11.2026 bis 17.12.2026",
@@ -368,7 +368,7 @@
   {
    "id": 6216,
    "title": "Friedhofsallee 84",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23554",
    "teil": "St. Lorenz-Nord",
    "dates": "30.11.2026 bis 18.12.2026",
@@ -432,17 +432,6 @@
    "lng": 10.84203
   },
   {
-   "id": 6121,
-   "title": "Johannes-Stelling-Straße",
-   "status": "aktuell",
-   "plz": "23560",
-   "teil": "St. Jürgen",
-   "dates": "19.10.2026 bis 29.11.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.61616,
-   "lng": 11.41513
-  },
-  {
    "id": 6081,
    "title": "Kalkbrennerstraße",
    "status": "aktuell",
@@ -478,7 +467,7 @@
   {
    "id": 6224,
    "title": "Kirschenallee",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23566",
    "teil": "St. Gertrud",
    "dates": "30.11.2026 bis 22.12.2026",
@@ -665,7 +654,7 @@
   {
    "id": 6189,
    "title": "Müggenbuschweg zwischen Ratzeburger Landstraße und Falkenhusener Weg",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23562",
    "teil": "St. Jürgen",
    "dates": "30.11.2026 bis 18.12.2026",
@@ -709,7 +698,7 @@
   {
    "id": 6236,
    "title": "Niendorfer Hauptstraße",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23560",
    "teil": "St. Jürgen",
    "dates": "30.11.2026 bis 16.12.2026",
@@ -753,7 +742,7 @@
   {
    "id": 6235,
    "title": "Otternweg",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23560",
    "teil": "St. Jürgen",
    "dates": "30.11.2026 bis 1.12.2026",
@@ -775,7 +764,7 @@
   {
    "id": 6185,
    "title": "Ratzeburger Allee, Fahlenkampsweg, Kahlhorststraße",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23562",
    "teil": "St. Jürgen",
    "dates": "30.11.2026 bis 22.12.2026",
@@ -808,13 +797,24 @@
   {
    "id": 6226,
    "title": "Schlutuper Straße",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23566",
    "teil": "St. Gertrud",
    "dates": "30.11.2026 bis 22.12.2026",
    "wirkung": "Fahrbahnverengung",
    "lat": 53.86862,
    "lng": 10.73478
+  },
+  {
+   "id": 6222,
+   "title": "Schwartauer Landstraße 28",
+   "status": "geplant",
+   "plz": "23554",
+   "teil": "St. Lorenz-Nord",
+   "dates": "14.12.2026 bis 23.12.2026",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.89019,
+   "lng": 10.68649
   },
   {
    "id": 5952,
@@ -874,7 +874,7 @@
   {
    "id": 6231,
    "title": "Spitzbergenstraße",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23570",
    "teil": "Travemünde",
    "dates": "30.11.2026 bis 11.12.2026",
@@ -929,7 +929,7 @@
   {
    "id": 6223,
    "title": "Waldhusener Weg",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23569",
    "teil": "Kücknitz",
    "dates": "30.11.2026 bis 22.12.2026",

@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T16:06:03+00:00",
+ "stand": "2026-12-01T06:47:45+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -82,7 +82,7 @@
   {
    "id": 6090,
    "title": "An der Falkenwiese",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23564",
    "teil": "St. Jürgen",
    "dates": "1.12.2026 bis 24.12.2026",
@@ -100,17 +100,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.8649,
    "lng": 10.6911
-  },
-  {
-   "id": 5400,
-   "title": "Beckergrube",
-   "status": "aktuell",
-   "plz": "23552",
-   "teil": "Innenstadt",
-   "dates": "15.10.2024 bis 30.11.2026",
-   "wirkung": "Vollsperrung, Lieferzonen errichtet",
-   "lat": 53.8696,
-   "lng": 10.6862
   },
   {
    "id": 6206,
@@ -254,28 +243,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.85261,
    "lng": 10.71348
-  },
-  {
-   "id": 5990,
-   "title": "Dornbreite 101-115",
-   "status": "aktuell",
-   "plz": "23556",
-   "teil": "St. Lorenz-Nord",
-   "dates": "7.9.2026 bis 30.11.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.87616,
-   "lng": 10.64025
-  },
-  {
-   "id": 5998,
-   "title": "Dornbreite 59-97",
-   "status": "aktuell",
-   "plz": "23556",
-   "teil": "St. Lorenz-Nord",
-   "dates": "14.9.2026 bis 30.11.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.87704,
-   "lng": 10.6444
   },
   {
    "id": 5977,
@@ -478,7 +445,7 @@
   {
    "id": 6230,
    "title": "Ivendorfer Landstrasse",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23570",
    "teil": "Travemünde",
    "dates": "1.12.2026 bis 29.1.2027",
@@ -518,17 +485,6 @@
    "wirkung": "Vollsperrung",
    "lat": 53.83925,
    "lng": 10.67708
-  },
-  {
-   "id": 6113,
-   "title": "Kieperhorst, Auf dem Ruhm",
-   "status": "aktuell",
-   "plz": "23560",
-   "teil": "St. Jürgen",
-   "dates": "12.10.2026 bis 30.11.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.8389,
-   "lng": 10.67649
   },
   {
    "id": 6224,
@@ -795,6 +751,17 @@
    "lng": 10.60956
   },
   {
+   "id": 6217,
+   "title": "Niendorfer Hauptstraße 44",
+   "status": "geplant",
+   "plz": "23560",
+   "teil": "Buntekuh",
+   "dates": "15.12.2026 bis 15.12.2026",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.82795,
+   "lng": 10.60306
+  },
+  {
    "id": 6132,
    "title": "Niendorfer Hauptstraße, Ecke Grote Bleeken",
    "status": "aktuell",
@@ -1006,7 +973,7 @@
   {
    "id": 6232,
    "title": "Tannenbergstraße",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23569",
    "teil": "Kücknitz",
    "dates": "1.12.2026 bis 2.12.2026",

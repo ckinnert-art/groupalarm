@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T06:47:45+00:00",
+ "stand": "2026-12-02T04:19:07+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -89,6 +89,28 @@
    "wirkung": "Vollsperrung",
    "lat": 53.86896,
    "lng": 10.70149
+  },
+  {
+   "id": 6253,
+   "title": "Auf der Wallhalbinsel",
+   "status": "aktuell",
+   "plz": "23554",
+   "teil": "Innenstadt",
+   "dates": "30.11.2026 bis 4.12.2026",
+   "wirkung": "Im Bereich der Arbeiten kann es zu Fahrbahnverengung kommen.",
+   "lat": 53.87241,
+   "lng": 10.67881
+  },
+  {
+   "id": 6252,
+   "title": "Bahnübergang Brockkamp",
+   "status": "aktuell",
+   "plz": "23560",
+   "teil": "Moisling",
+   "dates": "25.11.2026 bis 11.12.2026",
+   "wirkung": "Bahnübergang gesperrt",
+   "lat": 53.83156,
+   "lng": 10.57808
   },
   {
    "id": 4220,
@@ -305,7 +327,7 @@
    "status": "aktuell",
    "plz": "23564",
    "teil": "St. Jürgen",
-   "dates": "28.9.2026 bis 31.12.2026",
+   "dates": "28.9.2026 bis 28.2.2027",
    "wirkung": "Wanderbaustelle - Vollsperrung teilweise Fahrbahnverengung",
    "lat": 53.85977,
    "lng": 10.70537
@@ -476,6 +498,17 @@
    "lng": 10.69545
   },
   {
+   "id": 6249,
+   "title": "Katharinenstraße, Abschnitt: Schwartauer Allee - Marienstraße",
+   "status": "aktuell",
+   "plz": "23554",
+   "teil": "St. Lorenz-Nord",
+   "dates": "30.11.2026 bis 17.12.2026",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.87286,
+   "lng": 10.67654
+  },
+  {
    "id": 6065,
    "title": "Kieperhorst, Auf dem Ruhm",
    "status": "aktuell",
@@ -566,7 +599,7 @@
   {
    "id": 6241,
    "title": "Lindwurmstraße und Am Krautacker",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23570",
    "teil": "Travemünde",
    "dates": "2.12.2026 bis 10.12.2026",
@@ -707,17 +740,6 @@
    "lng": 10.72351
   },
   {
-   "id": 6064,
-   "title": "Mühlendamm 14-20",
-   "status": "aktuell",
-   "plz": "23552",
-   "teil": "Innenstadt",
-   "dates": "12.10.2026 bis 1.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.86089,
-   "lng": 10.6845
-  },
-  {
    "id": 5671,
    "title": "Mühlentorbrücke",
    "status": "aktuell",
@@ -784,6 +806,17 @@
    "lng": 10.6392
   },
   {
+   "id": 6250,
+   "title": "Niendorfer Straße 118a",
+   "status": "geplant",
+   "plz": "23560",
+   "teil": "Moisling",
+   "dates": "11.12.2026 bis 23.12.2026",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.84016,
+   "lng": 10.63001
+  },
+  {
    "id": 5855,
    "title": "Niendorfer Straße Nr. 90-130",
    "status": "aktuell",
@@ -804,17 +837,6 @@
    "wirkung": "Vollsperrung",
    "lat": 53.92318,
    "lng": 10.81832
-  },
-  {
-   "id": 6235,
-   "title": "Otternweg",
-   "status": "aktuell",
-   "plz": "23560",
-   "teil": "St. Jürgen",
-   "dates": "30.11.2026 bis 1.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.80115,
-   "lng": 10.6258
   },
   {
    "id": 4133,
@@ -841,7 +863,7 @@
   {
    "id": 6240,
    "title": "Redderkoppel",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23569",
    "teil": "Kücknitz",
    "dates": "2.12.2026 bis 4.12.2026",
@@ -881,6 +903,17 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.86862,
    "lng": 10.73478
+  },
+  {
+   "id": 6251,
+   "title": "Schwartauer Landstraße 20",
+   "status": "geplant",
+   "plz": "23554",
+   "teil": "St. Lorenz-Nord",
+   "dates": "14.12.2026 bis 25.12.2026",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.89861,
+   "lng": 10.69015
   },
   {
    "id": 6222,

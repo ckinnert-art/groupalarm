@@ -1,6 +1,12 @@
 {
  "einsaetze": [
   {
+   "datum": "30.11.2026",
+   "zeit": "07:39",
+   "wehr": "FF Travemünde",
+   "art": "Brandeinsatz"
+  },
+  {
    "datum": "26.11.2026",
    "zeit": "16:01",
    "wehr": "FF Kronsforde",
@@ -137,12 +143,6 @@
    "zeit": "00:05",
    "wehr": "FF Schlutup",
    "art": "Brandeinsatz"
-  },
-  {
-   "datum": "15.11.2026",
-   "zeit": "13:48",
-   "wehr": "FF Schönböcken",
-   "art": "Brandeinsatz"
   }
  ],
  "veranstaltungen": [
@@ -225,5 +225,5 @@
    "ort": "Wulfsdorf-Vorrade"
   }
  ],
- "stand": "2026-12-01T12:17:20+00:00"
+ "stand": "2026-12-02T11:08:26+00:00"
 }

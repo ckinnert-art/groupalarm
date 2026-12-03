@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02T04:19:07+00:00",
+ "stand": "2026-12-03T04:15:11+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -291,7 +291,7 @@
   {
    "id": 6245,
    "title": "Ebner-Eschenbach-Straße 33",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23562",
    "teil": "St. Jürgen",
    "dates": "3.12.2026 bis 18.12.2026",
@@ -331,6 +331,17 @@
    "wirkung": "Wanderbaustelle - Vollsperrung teilweise Fahrbahnverengung",
    "lat": 53.85977,
    "lng": 10.70537
+  },
+  {
+   "id": 6257,
+   "title": "Ernst-Deecke-Weg 76-82",
+   "status": "geplant",
+   "plz": "23568",
+   "teil": "St. Gertrud",
+   "dates": "7.12.2026 bis 11.12.2026",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.8989,
+   "lng": 10.75196
   },
   {
    "id": 6202,
@@ -485,6 +496,17 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.93837,
    "lng": 10.84203
+  },
+  {
+   "id": 6256,
+   "title": "Josephstraße 4 - 10",
+   "status": "geplant",
+   "plz": "23569",
+   "teil": "",
+   "dates": "7.12.2026 bis 18.12.2026",
+   "wirkung": "Vollsperrung",
+   "lat": 53.91199,
+   "lng": 10.80588
   },
   {
    "id": 6081,
@@ -883,6 +905,17 @@
    "lng": 10.80818
   },
   {
+   "id": 6255,
+   "title": "Rilkeweg",
+   "status": "aktuell",
+   "plz": "23562",
+   "teil": "St. Jürgen",
+   "dates": "3.12.2026 bis 11.12.2026",
+   "wirkung": "Vollsperrung",
+   "lat": 53.84484,
+   "lng": 10.69897
+  },
+  {
    "id": 6200,
    "title": "Schauenburger Weg 15",
    "status": "aktuell",
@@ -1002,17 +1035,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.86221,
    "lng": 10.74044
-  },
-  {
-   "id": 6232,
-   "title": "Tannenbergstraße",
-   "status": "aktuell",
-   "plz": "23569",
-   "teil": "Kücknitz",
-   "dates": "1.12.2026 bis 2.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.91999,
-   "lng": 10.81882
   },
   {
    "id": 6165,

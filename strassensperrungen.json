@@ -1,29 +1,7 @@
 {
- "stand": "2026-12-05T20:54:09+00:00",
+ "stand": "2026-12-06T02:16:35+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
-  {
-   "id": 6184,
-   "title": "Adalbert-Stifter-Straße 5-11",
-   "status": "aktuell",
-   "plz": "23562",
-   "teil": "St. Jürgen",
-   "dates": "13.11.2026 bis 5.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.84375,
-   "lng": 10.69874
-  },
-  {
-   "id": 6243,
-   "title": "Adalbert-Stifter-Straße 5-11",
-   "status": "aktuell",
-   "plz": "23562",
-   "teil": "St. Jürgen",
-   "dates": "16.11.2026 bis 5.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.84375,
-   "lng": 10.69874
-  },
   {
    "id": 2526,
    "title": "Alfstraße 29-31",
@@ -199,17 +177,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.85421,
    "lng": 10.73652
-  },
-  {
-   "id": 6190,
-   "title": "Brömbsenstraße 25 + St.-Jürgen-Ring 1-3 (Stichstraße)",
-   "status": "aktuell",
-   "plz": "23560",
-   "teil": "St. Jürgen",
-   "dates": "16.11.2026 bis 5.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.85186,
-   "lng": 10.68474
   },
   {
    "id": 4032,
@@ -903,17 +870,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.86975,
    "lng": 10.64611
-  },
-  {
-   "id": 6155,
-   "title": "Schützenhof 18",
-   "status": "aktuell",
-   "plz": "23558",
-   "teil": "St. Lorenz-Nord",
-   "dates": "25.11.2026 bis 5.12.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.86758,
-   "lng": 10.66701
   },
   {
    "id": 3887,

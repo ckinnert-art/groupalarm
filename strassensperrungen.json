@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T19:14:04+00:00",
+ "stand": "2026-12-07T01:28:07+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -170,7 +170,7 @@
   {
    "id": 6205,
    "title": "Brandenbaumer Landstr. 177",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23566",
    "teil": "St. Gertrud",
    "dates": "7.12.2026 bis 18.12.2026",
@@ -291,7 +291,7 @@
   {
    "id": 6257,
    "title": "Ernst-Deecke-Weg 76-82",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23568",
    "teil": "St. Gertrud",
    "dates": "7.12.2026 bis 11.12.2026",
@@ -313,7 +313,7 @@
   {
    "id": 6228,
    "title": "Finkenberg",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23558",
    "teil": "St. Lorenz-Süd",
    "dates": "7.12.2026 bis 10.12.2026",
@@ -379,7 +379,7 @@
   {
    "id": 6242,
    "title": "Gerty-Cori-Straße",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23562",
    "teil": "St. Jürgen",
    "dates": "7.12.2026 bis 7.12.2026",
@@ -412,7 +412,7 @@
   {
    "id": 6248,
    "title": "Im Brunskroog / Waldhusener Weg /Travemünder Landstraße bis Einmündung Kirchplatz",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23569",
    "teil": "Kücknitz",
    "dates": "7.12.2026 bis 18.12.2026",
@@ -445,7 +445,7 @@
   {
    "id": 6256,
    "title": "Josephstraße 4 - 10",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23569",
    "teil": "",
    "dates": "7.12.2026 bis 18.12.2026",
@@ -621,7 +621,7 @@
   {
    "id": 6219,
    "title": "Moislinger Berg",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23560",
    "teil": "Moisling",
    "dates": "7.12.2026 bis 25.12.2026",
@@ -742,7 +742,7 @@
   {
    "id": 6237,
    "title": "Ostpreußenring 249a - 255",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23569",
    "teil": "Kücknitz",
    "dates": "7.12.2026 bis 1.2.2027",

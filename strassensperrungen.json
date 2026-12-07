@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T01:28:07+00:00",
+ "stand": "2026-12-07T10:29:21+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -89,6 +89,17 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.8649,
    "lng": 10.6911
+  },
+  {
+   "id": 6265,
+   "title": "Baltische Allee",
+   "status": "aktuell",
+   "plz": "23560",
+   "teil": "St. Jürgen",
+   "dates": "1.12.2026 bis 23.12.2026",
+   "wirkung": "Fahrbahnverengung. Als Wanderbaustelle an mehreren Stellen.",
+   "lat": 53.83265,
+   "lng": 10.64901
   },
   {
    "id": 335,
@@ -914,6 +925,17 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.86221,
    "lng": 10.74044
+  },
+  {
+   "id": 6264,
+   "title": "Strandweg (zw. Backbord und Strandredder)",
+   "status": "geplant",
+   "plz": "23570",
+   "teil": "Travemünde",
+   "dates": "14.12.2026 bis 18.12.2026",
+   "wirkung": "Vollsperrung",
+   "lat": 53.96972,
+   "lng": 10.87887
   },
   {
    "id": 6218,

@@ -26,6 +26,12 @@
   },
   {
    "datum": "01.12.2026",
+   "zeit": "18:21",
+   "wehr": "FF Schlutup",
+   "art": "Hilfeleistungseinsatz"
+  },
+  {
+   "datum": "01.12.2026",
    "zeit": "18:19",
    "wehr": "FF Israelsdorf",
    "art": "Hilfeleistungseinsatz"
@@ -137,12 +143,6 @@
    "zeit": "20:00",
    "wehr": "FF Vorwerk",
    "art": "Brandeinsatz"
-  },
-  {
-   "datum": "18.11.2026",
-   "zeit": "12:57",
-   "wehr": "FF Travemünde",
-   "art": "Brandeinsatz"
   }
  ],
  "veranstaltungen": [
@@ -225,5 +225,5 @@
    "ort": "Wulfsdorf-Vorrade"
   }
  ],
- "stand": "2026-12-07T12:55:56+00:00"
+ "stand": "2026-12-08T02:51:54+00:00"
 }

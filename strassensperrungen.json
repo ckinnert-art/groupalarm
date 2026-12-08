@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T00:00:00+00:00",
+ "stand": "2026-12-08T10:49:58+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -410,6 +410,17 @@
    "lng": 10.59836
   },
   {
+   "id": 6267,
+   "title": "Ilsebillweg 1-5",
+   "status": "geplant",
+   "plz": "23560",
+   "teil": "Moisling",
+   "dates": "9.12.2026 bis 18.12.2026",
+   "wirkung": "Fahrbahneinschränkungen",
+   "lat": 53.8416,
+   "lng": 10.63525
+  },
+  {
    "id": 6248,
    "title": "Im Brunskroog / Waldhusener Weg /Travemünder Landstraße bis Einmündung Kirchplatz",
    "status": "aktuell",
@@ -639,6 +650,17 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.87815,
    "lng": 10.63827
+  },
+  {
+   "id": 6215,
+   "title": "Morkerkestraße",
+   "status": "aktuell",
+   "plz": "23564",
+   "teil": "St. Jürgen",
+   "dates": "9.11.2026 bis 31.12.2026",
+   "wirkung": "Vollsperrung",
+   "lat": 53.86754,
+   "lng": 10.7012
   },
   {
    "id": 6146,
@@ -980,6 +1002,17 @@
    "wirkung": "Sperrung der Straße",
    "lat": 53.8466,
    "lng": 10.7206
+  },
+  {
+   "id": 6049,
+   "title": "Weidekamp, Güterschlag und Am Neuhof",
+   "status": "aktuell",
+   "plz": "23558",
+   "teil": "St. Lorenz-Nord",
+   "dates": "12.10.2026 bis 18.12.2026",
+   "wirkung": "Vollsperrung",
+   "lat": 53.86395,
+   "lng": 10.65577
   },
   {
    "id": 6263,

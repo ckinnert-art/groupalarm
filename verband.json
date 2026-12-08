@@ -7,9 +7,21 @@
    "art": "Brandeinsatz"
   },
   {
+   "datum": "07.12.2026",
+   "zeit": "10:11",
+   "wehr": "FF Ivendorf",
+   "art": "Brandeinsatz"
+  },
+  {
    "datum": "06.12.2026",
    "zeit": "21:37",
    "wehr": "FF Padelügge Buntekuh",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "04.12.2026",
+   "zeit": "17:33",
+   "wehr": "FF Wulfsdorf-Vorrade",
    "art": "Brandeinsatz"
   },
   {
@@ -131,18 +143,6 @@
    "zeit": "01:39",
    "wehr": "FF Wulfsdorf-Vorrade",
    "art": "Brandeinsatz"
-  },
-  {
-   "datum": "20.11.2026",
-   "zeit": "08:31",
-   "wehr": "FF Vorwerk",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "18.11.2026",
-   "zeit": "20:00",
-   "wehr": "FF Vorwerk",
-   "art": "Brandeinsatz"
   }
  ],
  "veranstaltungen": [
@@ -225,5 +225,5 @@
    "ort": "Wulfsdorf-Vorrade"
   }
  ],
- "stand": "2026-12-08T02:51:54+00:00"
+ "stand": "2026-12-08T14:05:16+00:00"
 }

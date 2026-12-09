@@ -153,6 +153,30 @@
    "ort": "Travemünde"
   },
   {
+   "datum": "18.01.2027",
+   "zeit": "19:00",
+   "name": "WF-Dienstbesprechung",
+   "ort": ""
+  },
+  {
+   "datum": "23.01.2027",
+   "zeit": "",
+   "name": "Fahrberechtigung Feuerwehren bis 7,5t",
+   "ort": ""
+  },
+  {
+   "datum": "06.02.2027",
+   "zeit": "",
+   "name": "Sprechfunk Lehrgang",
+   "ort": ""
+  },
+  {
+   "datum": "15.02.2027",
+   "zeit": "19:00",
+   "name": "WF-Dienstbesprechung",
+   "ort": ""
+  },
+  {
    "datum": "27.02.2027",
    "zeit": "",
    "name": "Stadtjugendfeuerwehrversammlung",
@@ -168,6 +192,12 @@
    "datum": "19.03.2027",
    "zeit": "",
    "name": "Jugendgruppenleitung",
+   "ort": ""
+  },
+  {
+   "datum": "26.04.2027",
+   "zeit": "19:00",
+   "name": "WF-Dienstbesprechung",
    "ort": ""
   },
   {
@@ -189,6 +219,12 @@
    "ort": "Burgtor Sportplatz"
   },
   {
+   "datum": "21.06.2027",
+   "zeit": "19:00",
+   "name": "WF-Dienstbesprechung (evtl. mit Grillen)",
+   "ort": ""
+  },
+  {
    "datum": "05.07.2027",
    "zeit": "",
    "name": "Jugendwarteausschusssitzung",
@@ -207,10 +243,22 @@
    "ort": "Schlutup"
   },
   {
+   "datum": "06.09.2027",
+   "zeit": "19:00",
+   "name": "WF-Dienstbesprechung",
+   "ort": ""
+  },
+  {
    "datum": "13.09.2027",
    "zeit": "",
    "name": "Jugendwarteausschusssitzung",
    "ort": "Israelsdorf"
+  },
+  {
+   "datum": "01.11.2027",
+   "zeit": "19:00",
+   "name": "WF-Dienstbesprechung mit BL",
+   "ort": ""
   },
   {
    "datum": "13.11.2027",
@@ -223,7 +271,13 @@
    "zeit": "",
    "name": "Jugendwarteausschusssitzung",
    "ort": "Wulfsdorf-Vorrade"
+  },
+  {
+   "datum": "22.11.2027",
+   "zeit": "19:00",
+   "name": "WF-Dienstbesprechung",
+   "ort": ""
   }
  ],
- "stand": "2026-12-09T00:44:04+00:00"
+ "stand": "2026-12-09T12:01:56+00:00"
 }

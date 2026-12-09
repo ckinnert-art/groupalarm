@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09T07:05:36+00:00",
+ "stand": "2026-12-09T22:22:33+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -265,6 +265,17 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.84292,
    "lng": 10.69708
+  },
+  {
+   "id": 6268,
+   "title": "Eisenbahnstraße",
+   "status": "aktuell",
+   "plz": "23569",
+   "teil": "Kücknitz",
+   "dates": "8.12.2026 bis 18.12.2026",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.90355,
+   "lng": 10.81063
   },
   {
    "id": 6239,

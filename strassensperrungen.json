@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T22:19:39+00:00",
+ "stand": "2026-12-09T07:05:36+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -133,17 +133,6 @@
    "wirkung": "Vollsperrung",
    "lat": 53.85427,
    "lng": 10.62692
-  },
-  {
-   "id": 6260,
-   "title": "Bei der Gasanstalt 1",
-   "status": "aktuell",
-   "plz": "23560",
-   "teil": "St. Jürgen",
-   "dates": "1.12.2026 bis 8.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.84896,
-   "lng": 10.67749
   },
   {
    "id": 6234,
@@ -412,7 +401,7 @@
   {
    "id": 6267,
    "title": "Ilsebillweg 1-5",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23560",
    "teil": "Moisling",
    "dates": "9.12.2026 bis 18.12.2026",
@@ -826,17 +815,6 @@
    "wirkung": "Vollsperrung",
    "lat": 53.84484,
    "lng": 10.69897
-  },
-  {
-   "id": 6200,
-   "title": "Schauenburger Weg 15",
-   "status": "aktuell",
-   "plz": "23556",
-   "teil": "St. Lorenz-Nord",
-   "dates": "24.11.2026 bis 8.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.87992,
-   "lng": 10.65064
   },
   {
    "id": 6226,

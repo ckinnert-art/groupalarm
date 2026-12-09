@@ -20,6 +20,12 @@
   },
   {
    "datum": "04.12.2026",
+   "zeit": "18:22",
+   "wehr": "FF Priwall",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "04.12.2026",
    "zeit": "17:33",
    "wehr": "FF Wulfsdorf-Vorrade",
    "art": "Brandeinsatz"
@@ -137,12 +143,6 @@
    "zeit": "12:32",
    "wehr": "FF Dummersdorf",
    "art": "Brandeinsatz"
-  },
-  {
-   "datum": "21.11.2026",
-   "zeit": "01:39",
-   "wehr": "FF Wulfsdorf-Vorrade",
-   "art": "Brandeinsatz"
   }
  ],
  "veranstaltungen": [
@@ -225,5 +225,5 @@
    "ort": "Wulfsdorf-Vorrade"
   }
  ],
- "stand": "2026-12-08T14:05:16+00:00"
+ "stand": "2026-12-09T00:44:04+00:00"
 }

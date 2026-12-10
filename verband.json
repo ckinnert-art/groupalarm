@@ -14,6 +14,12 @@
   },
   {
    "datum": "07.12.2026",
+   "zeit": "10:11",
+   "wehr": "FF Travemünde",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "07.12.2026",
    "zeit": "06:44",
    "wehr": "FF Wulfsdorf-Vorrade",
    "art": "Brandeinsatz"
@@ -28,6 +34,12 @@
    "datum": "04.12.2026",
    "zeit": "18:22",
    "wehr": "FF Priwall",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "04.12.2026",
+   "zeit": "18:22",
+   "wehr": "FF Travemünde",
    "art": "Brandeinsatz"
   },
   {
@@ -131,18 +143,6 @@
    "zeit": "10:53",
    "wehr": "FF Kronsforde",
    "art": "Brandeinsatz"
-  },
-  {
-   "datum": "22.11.2026",
-   "zeit": "07:27",
-   "wehr": "FF Schlutup",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "21.11.2026",
-   "zeit": "12:39",
-   "wehr": "FF Travemünde",
-   "art": "Hilfeleistungseinsatz"
   }
  ],
  "veranstaltungen": [
@@ -213,6 +213,12 @@
    "ort": ""
   },
   {
+   "datum": "31.05.2027",
+   "zeit": "",
+   "name": "Kreisausbildertreffen",
+   "ort": ""
+  },
+  {
    "datum": "19.06.2027",
    "zeit": "",
    "name": "Pokalwettkampf/Spiele ohne Grenzen JF",
@@ -255,9 +261,21 @@
    "ort": "Israelsdorf"
   },
   {
+   "datum": "21.09.2027",
+   "zeit": "",
+   "name": "Lehrgangsleiter Arbeitstagung",
+   "ort": ""
+  },
+  {
    "datum": "01.11.2027",
    "zeit": "19:00",
    "name": "WF-Dienstbesprechung mit BL",
+   "ort": ""
+  },
+  {
+   "datum": "08.11.2027",
+   "zeit": "",
+   "name": "Kreisausbildertreffen",
    "ort": ""
   },
   {
@@ -279,5 +297,5 @@
    "ort": ""
   }
  ],
- "stand": "2026-12-10T02:52:50+00:00"
+ "stand": "2026-12-10T17:53:20+00:00"
 }

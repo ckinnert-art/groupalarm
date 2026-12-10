@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09T22:22:33+00:00",
+ "stand": "2026-12-10T10:46:28+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -410,6 +410,17 @@
    "lng": 10.59836
   },
   {
+   "id": 5905,
+   "title": "Holzweg",
+   "status": "aktuell",
+   "plz": "23569",
+   "teil": "Kücknitz",
+   "dates": "10.8.2026 bis 22.12.2026",
+   "wirkung": "Es handelt sich um eine Wanderbaustelle. Es kann zu einer Fahrbahnverengung kommen.",
+   "lat": 53.92457,
+   "lng": 10.78758
+  },
+  {
    "id": 6267,
    "title": "Ilsebillweg 1-5",
    "status": "aktuell",
@@ -639,17 +650,6 @@
    "wirkung": "Fahrbahnverengung. Arbeiten von 9.00 Uhr- 14.30 Uhr.",
    "lat": 53.84489,
    "lng": 10.64237
-  },
-  {
-   "id": 6199,
-   "title": "Moristeig 48",
-   "status": "aktuell",
-   "plz": "23556",
-   "teil": "St. Lorenz-Nord",
-   "dates": "25.11.2026 bis 9.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.87815,
-   "lng": 10.63827
   },
   {
    "id": 6215,

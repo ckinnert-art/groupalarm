@@ -13,6 +13,12 @@
    "art": "Brandeinsatz"
   },
   {
+   "datum": "07.12.2026",
+   "zeit": "06:44",
+   "wehr": "FF Wulfsdorf-Vorrade",
+   "art": "Brandeinsatz"
+  },
+  {
    "datum": "06.12.2026",
    "zeit": "21:37",
    "wehr": "FF Padelügge Buntekuh",
@@ -137,12 +143,6 @@
    "zeit": "12:39",
    "wehr": "FF Travemünde",
    "art": "Hilfeleistungseinsatz"
-  },
-  {
-   "datum": "21.11.2026",
-   "zeit": "12:32",
-   "wehr": "FF Dummersdorf",
-   "art": "Brandeinsatz"
   }
  ],
  "veranstaltungen": [
@@ -279,5 +279,5 @@
    "ort": ""
   }
  ],
- "stand": "2026-12-09T12:01:56+00:00"
+ "stand": "2026-12-10T02:52:50+00:00"
 }

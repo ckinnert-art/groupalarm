@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T04:19:51+00:00",
+ "stand": "2026-12-11T21:21:25+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -74,7 +74,7 @@
    "status": "aktuell",
    "plz": "23560",
    "teil": "Moisling",
-   "dates": "25.11.2026 bis 11.12.2026",
+   "dates": "25.11.2026 bis 22.1.2027",
    "wirkung": "Bahnübergang gesperrt",
    "lat": 53.83156,
    "lng": 10.57808
@@ -740,6 +740,17 @@
    "lng": 10.81832
   },
   {
+   "id": 6269,
+   "title": "Percevalstraße 17",
+   "status": "geplant",
+   "plz": "23564",
+   "teil": "St. Jürgen",
+   "dates": "14.12.2026 bis 18.12.2026",
+   "wirkung": "Vollsperrung",
+   "lat": 53.86724,
+   "lng": 10.70076
+  },
+  {
    "id": 4133,
    "title": "Ratzeburger Allee / Weinbergstraße",
    "status": "aktuell",
@@ -914,6 +925,17 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.88888,
    "lng": 10.67862
+  },
+  {
+   "id": 6270,
+   "title": "Vogteistraße 7",
+   "status": "geplant",
+   "plz": "23570",
+   "teil": "Travemünde",
+   "dates": "21.12.2026 bis 21.12.2026",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.43892,
+   "lng": 10.0033
   },
   {
    "id": 6244,

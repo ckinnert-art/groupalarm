@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10T10:46:28+00:00",
+ "stand": "2026-12-11T04:19:51+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -322,17 +322,6 @@
    "lng": 10.69848
   },
   {
-   "id": 6228,
-   "title": "Finkenberg",
-   "status": "aktuell",
-   "plz": "23558",
-   "teil": "St. Lorenz-Süd",
-   "dates": "7.12.2026 bis 10.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.85483,
-   "lng": 10.66997
-  },
-  {
    "id": 6210,
    "title": "Flintenbreite Ecke Paul-Gerhardt-Straße",
    "status": "aktuell",
@@ -531,17 +520,6 @@
    "lng": 10.68885
   },
   {
-   "id": 6247,
-   "title": "Konrad-Adenauer-Straße 7",
-   "status": "aktuell",
-   "plz": "23558",
-   "teil": "St. Lorenz-Süd",
-   "dates": "8.12.2026 bis 10.12.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.86865,
-   "lng": 10.67335
-  },
-  {
    "id": 6047,
    "title": "Kumulusstraße 7",
    "status": "aktuell",
@@ -584,17 +562,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.82157,
    "lng": 10.65379
-  },
-  {
-   "id": 6241,
-   "title": "Lindwurmstraße und Am Krautacker",
-   "status": "aktuell",
-   "plz": "23570",
-   "teil": "Travemünde",
-   "dates": "2.12.2026 bis 10.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.95684,
-   "lng": 10.84524
   },
   {
    "id": 4319,
@@ -742,7 +709,7 @@
   {
    "id": 6250,
    "title": "Niendorfer Straße 118a",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23560",
    "teil": "Moisling",
    "dates": "11.12.2026 bis 23.12.2026",

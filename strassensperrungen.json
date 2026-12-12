@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T21:21:25+00:00",
+ "stand": "2026-12-12T11:28:50+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -133,17 +133,6 @@
    "wirkung": "Vollsperrung",
    "lat": 53.85427,
    "lng": 10.62692
-  },
-  {
-   "id": 6234,
-   "title": "Beidendorfer Hauptstraße",
-   "status": "aktuell",
-   "plz": "23560",
-   "teil": "St. Jürgen",
-   "dates": "30.11.2026 bis 11.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.78755,
-   "lng": 10.67675
   },
   {
    "id": 6207,
@@ -300,17 +289,6 @@
    "lng": 10.70537
   },
   {
-   "id": 6257,
-   "title": "Ernst-Deecke-Weg 76-82",
-   "status": "aktuell",
-   "plz": "23568",
-   "teil": "St. Gertrud",
-   "dates": "7.12.2026 bis 11.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.8989,
-   "lng": 10.75196
-  },
-  {
    "id": 6202,
    "title": "Falkenstraße _ An der Falkenwiese",
    "status": "aktuell",
@@ -331,17 +309,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.88742,
    "lng": 10.65804
-  },
-  {
-   "id": 6233,
-   "title": "Forstweg",
-   "status": "aktuell",
-   "plz": "23569",
-   "teil": "Kücknitz",
-   "dates": "25.11.2026 bis 11.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.91184,
-   "lng": 10.7889
   },
   {
    "id": 6227,
@@ -375,17 +342,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.88734,
    "lng": 10.66141
-  },
-  {
-   "id": 6080,
-   "title": "Große Kiesau 9",
-   "status": "aktuell",
-   "plz": "23552",
-   "teil": "Innenstadt",
-   "dates": "5.10.2026 bis 11.12.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.87175,
-   "lng": 10.6842
   },
   {
    "id": 6028,
@@ -773,17 +729,6 @@
    "lng": 10.71225
   },
   {
-   "id": 5931,
-   "title": "Redderkoppel / Vorderste Fichteln",
-   "status": "aktuell",
-   "plz": "23569",
-   "teil": "Kücknitz",
-   "dates": "31.8.2026 bis 11.12.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.91195,
-   "lng": 10.80818
-  },
-  {
    "id": 6259,
    "title": "Redderkoppel / Vorderste Fichteln",
    "status": "aktuell",
@@ -793,17 +738,6 @@
    "wirkung": "Vollsperrung",
    "lat": 53.9119,
    "lng": 10.80813
-  },
-  {
-   "id": 6255,
-   "title": "Rilkeweg",
-   "status": "aktuell",
-   "plz": "23562",
-   "teil": "St. Jürgen",
-   "dates": "3.12.2026 bis 11.12.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.84484,
-   "lng": 10.69897
   },
   {
    "id": 6226,
@@ -870,28 +804,6 @@
    "wirkung": "Vollsperrung - Umleitung ausgeschildert",
    "lat": 53.8627,
    "lng": 10.6636
-  },
-  {
-   "id": 6118,
-   "title": "Siebente Querstraße 10",
-   "status": "aktuell",
-   "plz": "23552",
-   "teil": "Innenstadt",
-   "dates": "5.10.2026 bis 11.12.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.86912,
-   "lng": 10.68144
-  },
-  {
-   "id": 6231,
-   "title": "Spitzbergenstraße",
-   "status": "aktuell",
-   "plz": "23570",
-   "teil": "Travemünde",
-   "dates": "30.11.2026 bis 11.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.96916,
-   "lng": 10.86158
   },
   {
    "id": 6139,
@@ -991,17 +903,6 @@
    "wirkung": "Vollsperrung",
    "lat": 53.86395,
    "lng": 10.65577
-  },
-  {
-   "id": 6263,
-   "title": "Weinbergstraße",
-   "status": "aktuell",
-   "plz": "23562",
-   "teil": "St. Jürgen",
-   "dates": "30.11.2026 bis 11.12.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.84628,
-   "lng": 10.70834
   },
   {
    "id": 6246,

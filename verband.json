@@ -2,6 +2,12 @@
  "einsaetze": [
   {
    "datum": "12.12.2026",
+   "zeit": "14:42",
+   "wehr": "FF Israelsdorf",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "12.12.2026",
    "zeit": "00:49",
    "wehr": "FF Vorwerk",
    "art": "Brandeinsatz"
@@ -11,6 +17,24 @@
    "zeit": "15:40",
    "wehr": "IuK",
    "art": "Brandeinsatz"
+  },
+  {
+   "datum": "10.12.2026",
+   "zeit": "11:05",
+   "wehr": "LZG",
+   "art": "Hilfeleistungseinsatz"
+  },
+  {
+   "datum": "10.12.2026",
+   "zeit": "11:05",
+   "wehr": "FF Siems",
+   "art": "Hilfeleistungseinsatz"
+  },
+  {
+   "datum": "10.12.2026",
+   "zeit": "11:05",
+   "wehr": "FF Dummersdorf",
+   "art": "Hilfeleistungseinsatz"
   },
   {
    "datum": "07.12.2026",
@@ -74,6 +98,12 @@
   },
   {
    "datum": "01.12.2026",
+   "zeit": "18:20",
+   "wehr": "LZG",
+   "art": "Hilfeleistungseinsatz"
+  },
+  {
+   "datum": "01.12.2026",
    "zeit": "18:19",
    "wehr": "FF Israelsdorf",
    "art": "Hilfeleistungseinsatz"
@@ -113,36 +143,6 @@
    "zeit": "09:06",
    "wehr": "FF Schönböcken",
    "art": "Brandeinsatz"
-  },
-  {
-   "datum": "25.11.2026",
-   "zeit": "23:50",
-   "wehr": "LZG",
-   "art": "Hilfeleistungseinsatz"
-  },
-  {
-   "datum": "25.11.2026",
-   "zeit": "23:50",
-   "wehr": "FF Dummersdorf",
-   "art": "Hilfeleistungseinsatz"
-  },
-  {
-   "datum": "25.11.2026",
-   "zeit": "23:48",
-   "wehr": "FF Siems",
-   "art": "Hilfeleistungseinsatz"
-  },
-  {
-   "datum": "23.11.2026",
-   "zeit": "13:39",
-   "wehr": "FF Genin",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "23.11.2026",
-   "zeit": "13:38",
-   "wehr": "FF Krummesse",
-   "art": "Hilfeleistungseinsatz"
   }
  ],
  "veranstaltungen": [
@@ -297,5 +297,5 @@
    "ort": ""
   }
  ],
- "stand": "2026-12-12T17:13:00+00:00"
+ "stand": "2026-12-13T22:42:59+00:00"
 }

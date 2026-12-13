@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T11:28:50+00:00",
+ "stand": "2026-12-13T03:15:28+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -23,17 +23,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.88704,
    "lng": 10.78365
-  },
-  {
-   "id": 6214,
-   "title": "Alter Wasserturm 2-20",
-   "status": "aktuell",
-   "plz": "23564",
-   "teil": "St. Jürgen",
-   "dates": "23.11.2026 bis 12.12.2026",
-   "wirkung": "Fahrbahnverengung - Wanderbaustelle",
-   "lat": 53.85568,
-   "lng": 10.7007
   },
   {
    "id": 6221,
@@ -386,17 +375,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.90807,
    "lng": 10.79602
-  },
-  {
-   "id": 6128,
-   "title": "Im Gleisdreieck, Grootkoppel",
-   "status": "aktuell",
-   "plz": "23566",
-   "teil": "St. Gertrud",
-   "dates": "14.10.2026 bis 12.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.86995,
-   "lng": 10.74658
   },
   {
    "id": 6230,

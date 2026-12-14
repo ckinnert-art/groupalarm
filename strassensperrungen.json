@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T18:22:50+00:00",
+ "stand": "2026-12-14T08:14:41+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -467,7 +467,7 @@
   {
    "id": 6261,
    "title": "Lange Reihe",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23568",
    "teil": "St. Gertrud",
    "dates": "14.12.2026 bis 18.12.2026",
@@ -676,7 +676,7 @@
   {
    "id": 6269,
    "title": "Percevalstraße 17",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23564",
    "teil": "St. Jürgen",
    "dates": "14.12.2026 bis 18.12.2026",
@@ -731,7 +731,7 @@
   {
    "id": 6251,
    "title": "Schwartauer Landstraße 20",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23554",
    "teil": "St. Lorenz-Nord",
    "dates": "14.12.2026 bis 25.12.2026",
@@ -742,7 +742,7 @@
   {
    "id": 6222,
    "title": "Schwartauer Landstraße 28",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23554",
    "teil": "St. Lorenz-Nord",
    "dates": "14.12.2026 bis 23.12.2026",
@@ -784,20 +784,9 @@
    "lng": 10.6636
   },
   {
-   "id": 6139,
-   "title": "St. Gertrud / Diamantweg",
-   "status": "aktuell",
-   "plz": "23566",
-   "teil": "St. Gertrud",
-   "dates": "23.11.2026 bis 13.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.86221,
-   "lng": 10.74044
-  },
-  {
    "id": 6264,
    "title": "Strandweg (zw. Backbord und Strandredder)",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23570",
    "teil": "Travemünde",
    "dates": "14.12.2026 bis 18.12.2026",

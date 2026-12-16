@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T05:37:04+00:00",
+ "stand": "2026-12-16T01:33:23+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -617,17 +617,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.83045,
    "lng": 10.60956
-  },
-  {
-   "id": 6217,
-   "title": "Niendorfer Hauptstraße 44",
-   "status": "aktuell",
-   "plz": "23560",
-   "teil": "Buntekuh",
-   "dates": "15.12.2026 bis 15.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.82795,
-   "lng": 10.60306
   },
   {
    "id": 6158,

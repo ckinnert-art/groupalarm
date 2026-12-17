@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T15:45:32+00:00",
+ "stand": "2026-12-17T23:51:00+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -23,17 +23,6 @@
    "wirkung": "Vollsperrung im Baubereich",
    "lat": 53.86966,
    "lng": 10.68208
-  },
-  {
-   "id": 6186,
-   "title": "Alte Mühle 1-1c",
-   "status": "aktuell",
-   "plz": "23568",
-   "teil": "St. Gertrud",
-   "dates": "16.11.2026 bis 17.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.88704,
-   "lng": 10.78365
   },
   {
    "id": 6221,
@@ -124,17 +113,6 @@
    "lng": 10.6554
   },
   {
-   "id": 6197,
-   "title": "Bei den Obstgärten (zwischen Herrenholz und Nr. 4)",
-   "status": "aktuell",
-   "plz": "23556",
-   "teil": "Buntekuh",
-   "dates": "23.11.2026 bis 17.12.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.85427,
-   "lng": 10.62692
-  },
-  {
    "id": 6207,
    "title": "Beim Meilenstein ggü. 14",
    "status": "aktuell",
@@ -179,17 +157,6 @@
    "lng": 10.6786
   },
   {
-   "id": 6042,
-   "title": "Bülowstraße",
-   "status": "aktuell",
-   "plz": "23566",
-   "teil": "St. Gertrud",
-   "dates": "10.8.2026 bis 17.12.2026",
-   "wirkung": "Vollsperrung während der Arbeitszeit von 6.30 - 16.00 Uhr danach ist die Zufahrt wieder frei - Fahrbahnverengung",
-   "lat": 53.87032,
-   "lng": 10.71798
-  },
-  {
    "id": 4293,
    "title": "Charlottenstraße 24",
    "status": "aktuell",
@@ -210,17 +177,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.85578,
    "lng": 10.7377
-  },
-  {
-   "id": 5977,
-   "title": "Dr.-Julius-Leber-Straße 1",
-   "status": "aktuell",
-   "plz": "23552",
-   "teil": "Innenstadt",
-   "dates": "31.8.2026 bis 17.12.2026",
-   "wirkung": "Fahrbahnverengung - Vollsperrung",
-   "lat": 53.86814,
-   "lng": 10.68693
   },
   {
    "id": 6258,
@@ -300,17 +256,6 @@
    "lng": 10.69848
   },
   {
-   "id": 6271,
-   "title": "Finkenberg 38",
-   "status": "aktuell",
-   "plz": "23558",
-   "teil": "St. Lorenz-Süd",
-   "dates": "14.12.2026 bis 17.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.85556,
-   "lng": 10.67089
-  },
-  {
    "id": 6210,
    "title": "Flintenbreite Ecke Paul-Gerhardt-Straße",
    "status": "aktuell",
@@ -320,17 +265,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.88742,
    "lng": 10.65804
-  },
-  {
-   "id": 6227,
-   "title": "Fregattenstrasse",
-   "status": "aktuell",
-   "plz": "23588",
-   "teil": "Buntekuh",
-   "dates": "30.11.2026 bis 17.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.85923,
-   "lng": 10.65373
   },
   {
    "id": 5953,
@@ -432,17 +366,6 @@
    "lng": 10.69545
   },
   {
-   "id": 6249,
-   "title": "Katharinenstraße, Abschnitt: Schwartauer Allee - Marienstraße",
-   "status": "aktuell",
-   "plz": "23554",
-   "teil": "St. Lorenz-Nord",
-   "dates": "30.11.2026 bis 17.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.87286,
-   "lng": 10.67654
-  },
-  {
    "id": 6065,
    "title": "Kieperhorst, Auf dem Ruhm",
    "status": "aktuell",
@@ -540,17 +463,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.90238,
    "lng": 10.68603
-  },
-  {
-   "id": 6095,
-   "title": "Meesenring",
-   "status": "aktuell",
-   "plz": "23566",
-   "teil": "St. Gertrud",
-   "dates": "12.10.2026 bis 17.12.2026",
-   "wirkung": "Wanderbaustelle Vollsperrung - Umleitung ausgeschildert Teilweise Fahrbahnverengung",
-   "lat": 53.86613,
-   "lng": 10.71635
   },
   {
    "id": 6160,

@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T21:40:20+00:00",
+ "stand": "2026-12-17T02:17:20+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -606,17 +606,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.8591,
    "lng": 10.6911
-  },
-  {
-   "id": 6236,
-   "title": "Niendorfer Hauptstraße",
-   "status": "aktuell",
-   "plz": "23560",
-   "teil": "St. Jürgen",
-   "dates": "30.11.2026 bis 16.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.83045,
-   "lng": 10.60956
   },
   {
    "id": 6158,

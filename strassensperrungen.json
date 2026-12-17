@@ -1,7 +1,18 @@
 {
- "stand": "2026-12-17T08:48:45+00:00",
+ "stand": "2026-12-17T15:45:32+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
+  {
+   "id": 6272,
+   "title": "Adalbert-Stifter-Straße 5-11",
+   "status": "aktuell",
+   "plz": "23562",
+   "teil": "St. Jürgen",
+   "dates": "11.12.2026 bis 19.12.2026",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.84375,
+   "lng": 10.69874
+  },
   {
    "id": 2526,
    "title": "Alfstraße 29-31",
@@ -289,6 +300,17 @@
    "lng": 10.69848
   },
   {
+   "id": 6271,
+   "title": "Finkenberg 38",
+   "status": "aktuell",
+   "plz": "23558",
+   "teil": "St. Lorenz-Süd",
+   "dates": "14.12.2026 bis 17.12.2026",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.85556,
+   "lng": 10.67089
+  },
+  {
    "id": 6210,
    "title": "Flintenbreite Ecke Paul-Gerhardt-Straße",
    "status": "aktuell",
@@ -448,7 +470,7 @@
    "status": "aktuell",
    "plz": "23552",
    "teil": "Innenstadt",
-   "dates": "9.11.2026 bis 23.12.2026",
+   "dates": "9.11.2026 bis 26.2.2027",
    "wirkung": "Vollsperrung",
    "lat": 53.87326,
    "lng": 10.68885
@@ -646,7 +668,7 @@
    "status": "aktuell",
    "plz": "23569",
    "teil": "Kücknitz",
-   "dates": "7.12.2026 bis 1.2.2027",
+   "dates": "7.12.2026 bis 12.3.2027",
    "wirkung": "Vollsperrung",
    "lat": 53.92318,
    "lng": 10.81832

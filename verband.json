@@ -27,6 +27,12 @@
   {
    "datum": "14.12.2026",
    "zeit": "13:40",
+   "wehr": "FF Moisling",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "14.12.2026",
+   "zeit": "13:40",
    "wehr": "FF Krummesse",
    "art": "Brandeinsatz"
   },
@@ -136,12 +142,6 @@
    "datum": "04.12.2026",
    "zeit": "18:22",
    "wehr": "FF Priwall",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "04.12.2026",
-   "zeit": "18:22",
-   "wehr": "FF Travemünde",
    "art": "Brandeinsatz"
   }
  ],
@@ -297,5 +297,5 @@
    "ort": ""
   }
  ],
- "stand": "2026-12-17T19:59:45+00:00"
+ "stand": "2026-12-18T15:40:08+00:00"
 }

@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T23:51:00+00:00",
+ "stand": "2026-12-18T11:35:22+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -157,6 +157,17 @@
    "lng": 10.6786
   },
   {
+   "id": 6042,
+   "title": "Bülowstraße",
+   "status": "aktuell",
+   "plz": "23566",
+   "teil": "St. Gertrud",
+   "dates": "10.8.2026 bis 26.2.2027",
+   "wirkung": "Vollsperrung während der Arbeitszeit von 6.30 - 16.00 Uhr danach ist die Zufahrt wieder frei - Fahrbahnverengung",
+   "lat": 53.87032,
+   "lng": 10.71798
+  },
+  {
    "id": 4293,
    "title": "Charlottenstraße 24",
    "status": "aktuell",
@@ -195,7 +206,7 @@
    "status": "aktuell",
    "plz": "23564",
    "teil": "St. Jürgen",
-   "dates": "8.10.2026 bis 22.12.2026",
+   "dates": "8.10.2026 bis 19.2.2027",
    "wirkung": "Vollsperrung",
    "lat": 53.852,
    "lng": 10.69786
@@ -243,6 +254,17 @@
    "wirkung": "Wanderbaustelle - Vollsperrung teilweise Fahrbahnverengung",
    "lat": 53.85977,
    "lng": 10.70537
+  },
+  {
+   "id": 6275,
+   "title": "Falkenhusener Weg",
+   "status": "aktuell",
+   "plz": "23562",
+   "teil": "St. Jürgen",
+   "dates": "19.11.2026 bis 31.3.2027",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.82288,
+   "lng": 10.73875
   },
   {
    "id": 6202,
@@ -327,7 +349,7 @@
    "status": "aktuell",
    "plz": "23569",
    "teil": "Kücknitz",
-   "dates": "7.12.2026 bis 18.12.2026",
+   "dates": "7.12.2026 bis 30.1.2027",
    "wirkung": "Fahrbahnverengung",
    "lat": 53.90807,
    "lng": 10.79602
@@ -364,6 +386,17 @@
    "wirkung": "Vollsperrung",
    "lat": 53.84726,
    "lng": 10.69545
+  },
+  {
+   "id": 6249,
+   "title": "Katharinenstraße, Abschnitt: Schwartauer Allee - Marienstraße",
+   "status": "aktuell",
+   "plz": "23554",
+   "teil": "St. Lorenz-Nord",
+   "dates": "30.11.2026 bis 26.1.2027",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.87286,
+   "lng": 10.67654
   },
   {
    "id": 6065,
@@ -674,6 +707,17 @@
    "lng": 10.73786
   },
   {
+   "id": 6277,
+   "title": "Schäferstraße und Am Schaar 4 und 4a",
+   "status": "aktuell",
+   "plz": "23564",
+   "teil": "St. Gertrud",
+   "dates": "15.12.2026 bis 5.2.2027",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.85161,
+   "lng": 10.73262
+  },
+  {
    "id": 6177,
    "title": "Schönböckener Straße 82-86",
    "status": "aktuell",
@@ -694,6 +738,17 @@
    "wirkung": "Vollsperrung - Umleitung ausgeschildert",
    "lat": 53.8627,
    "lng": 10.6636
+  },
+  {
+   "id": 6276,
+   "title": "Schützenstraße, Töpferweg",
+   "status": "geplant",
+   "plz": "23558",
+   "teil": "St. Lorenz-Süd",
+   "dates": "21.12.2026 bis 26.3.2027",
+   "wirkung": "Vollsperrung",
+   "lat": 53.86458,
+   "lng": 10.66742
   },
   {
    "id": 6264,
@@ -800,7 +855,7 @@
    "status": "aktuell",
    "plz": "23556",
    "teil": "Buntekuh",
-   "dates": "7.9.2026 bis 18.12.2026",
+   "dates": "7.9.2026 bis 26.2.2027",
    "wirkung": "Fahrbahnverengung - Einbahnstr.-Regelung",
    "lat": 53.85643,
    "lng": 10.64056

@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T21:05:12+00:00",
+ "stand": "2026-12-19T00:24:43+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -113,17 +113,6 @@
    "lng": 10.6554
   },
   {
-   "id": 6207,
-   "title": "Beim Meilenstein ggü. 14",
-   "status": "aktuell",
-   "plz": "23568",
-   "teil": "St. Gertrud",
-   "dates": "23.11.2026 bis 18.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.88939,
-   "lng": 10.79036
-  },
-  {
    "id": 6188,
    "title": "Borstelweg 21",
    "status": "aktuell",
@@ -133,17 +122,6 @@
    "wirkung": "Zufahrten zur Tankstelle gesperrt",
    "lat": 53.9122,
    "lng": 10.79269
-  },
-  {
-   "id": 6205,
-   "title": "Brandenbaumer Landstr. 177",
-   "status": "aktuell",
-   "plz": "23566",
-   "teil": "St. Gertrud",
-   "dates": "7.12.2026 bis 18.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.85421,
-   "lng": 10.73652
   },
   {
    "id": 4032,
@@ -190,17 +168,6 @@
    "lng": 10.7377
   },
   {
-   "id": 6258,
-   "title": "Dänischburger Landstraße 70",
-   "status": "aktuell",
-   "plz": "23569",
-   "teil": "Kücknitz",
-   "dates": "3.12.2026 bis 18.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.91376,
-   "lng": 10.73813
-  },
-  {
    "id": 6129,
    "title": "Dürerstraße, Holbeinstraße",
    "status": "aktuell",
@@ -210,28 +177,6 @@
    "wirkung": "Vollsperrung",
    "lat": 53.852,
    "lng": 10.69786
-  },
-  {
-   "id": 6245,
-   "title": "Ebner-Eschenbach-Straße 33",
-   "status": "aktuell",
-   "plz": "23562",
-   "teil": "St. Jürgen",
-   "dates": "3.12.2026 bis 18.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.84292,
-   "lng": 10.69708
-  },
-  {
-   "id": 6268,
-   "title": "Eisenbahnstraße",
-   "status": "aktuell",
-   "plz": "23569",
-   "teil": "Kücknitz",
-   "dates": "8.12.2026 bis 18.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.90355,
-   "lng": 10.81063
   },
   {
    "id": 6239,
@@ -278,17 +223,6 @@
    "lng": 10.69848
   },
   {
-   "id": 6210,
-   "title": "Flintenbreite Ecke Paul-Gerhardt-Straße",
-   "status": "aktuell",
-   "plz": "23554",
-   "teil": "St. Lorenz-Nord",
-   "dates": "23.11.2026 bis 18.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.88742,
-   "lng": 10.65804
-  },
-  {
    "id": 5953,
    "title": "Fregattenstraße / Ziegelstraße",
    "status": "aktuell",
@@ -300,28 +234,6 @@
    "lng": 10.64899
   },
   {
-   "id": 6216,
-   "title": "Friedhofsallee 84",
-   "status": "aktuell",
-   "plz": "23554",
-   "teil": "St. Lorenz-Nord",
-   "dates": "30.11.2026 bis 18.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.88734,
-   "lng": 10.66141
-  },
-  {
-   "id": 6028,
-   "title": "Hellkamp und Holzkoppel",
-   "status": "aktuell",
-   "plz": "23560",
-   "teil": "Moisling",
-   "dates": "14.9.2026 bis 18.12.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.82432,
-   "lng": 10.59836
-  },
-  {
    "id": 5905,
    "title": "Holzweg",
    "status": "aktuell",
@@ -331,17 +243,6 @@
    "wirkung": "Es handelt sich um eine Wanderbaustelle. Es kann zu einer Fahrbahnverengung kommen.",
    "lat": 53.92457,
    "lng": 10.78758
-  },
-  {
-   "id": 6267,
-   "title": "Ilsebillweg 1-5",
-   "status": "aktuell",
-   "plz": "23560",
-   "teil": "Moisling",
-   "dates": "9.12.2026 bis 18.12.2026",
-   "wirkung": "Fahrbahneinschränkungen",
-   "lat": 53.8416,
-   "lng": 10.63525
   },
   {
    "id": 6248,
@@ -364,17 +265,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.94407,
    "lng": 10.8487
-  },
-  {
-   "id": 6256,
-   "title": "Josephstraße 4 - 10",
-   "status": "aktuell",
-   "plz": "23569",
-   "teil": "",
-   "dates": "7.12.2026 bis 18.12.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.91199,
-   "lng": 10.80588
   },
   {
    "id": 6081,
@@ -443,17 +333,6 @@
    "lng": 10.85283
   },
   {
-   "id": 6261,
-   "title": "Lange Reihe",
-   "status": "aktuell",
-   "plz": "23568",
-   "teil": "St. Gertrud",
-   "dates": "14.12.2026 bis 18.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.87689,
-   "lng": 10.69856
-  },
-  {
    "id": 4282,
    "title": "Lange Reihe 35-39",
    "status": "aktuell",
@@ -485,17 +364,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.9082,
    "lng": 10.7673
-  },
-  {
-   "id": 6209,
-   "title": "Lüderitzstraße 19",
-   "status": "aktuell",
-   "plz": "23554",
-   "teil": "St. Lorenz-Nord",
-   "dates": "25.11.2026 bis 18.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.90238,
-   "lng": 10.68603
   },
   {
    "id": 6160,
@@ -542,17 +410,6 @@
    "lng": 10.7015
   },
   {
-   "id": 6189,
-   "title": "Müggenbuschweg zwischen Ratzeburger Landstraße und Falkenhusener Weg",
-   "status": "aktuell",
-   "plz": "23562",
-   "teil": "St. Jürgen",
-   "dates": "30.11.2026 bis 18.12.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.82359,
-   "lng": 10.72351
-  },
-  {
    "id": 5671,
    "title": "Mühlentorbrücke",
    "status": "aktuell",
@@ -597,17 +454,6 @@
    "lng": 10.63001
   },
   {
-   "id": 5855,
-   "title": "Niendorfer Straße Nr. 90-130",
-   "status": "aktuell",
-   "plz": "23560",
-   "teil": "Moisling",
-   "dates": "16.7.2026 bis 18.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.84095,
-   "lng": 10.63184
-  },
-  {
    "id": 6237,
    "title": "Ostpreußenring 249a - 255",
    "status": "aktuell",
@@ -617,17 +463,6 @@
    "wirkung": "Vollsperrung",
    "lat": 53.92318,
    "lng": 10.81832
-  },
-  {
-   "id": 6269,
-   "title": "Percevalstraße 17",
-   "status": "aktuell",
-   "plz": "23564",
-   "teil": "St. Jürgen",
-   "dates": "14.12.2026 bis 18.12.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.86724,
-   "lng": 10.70076
   },
   {
    "id": 4133,
@@ -718,17 +553,6 @@
    "lng": 10.73262
   },
   {
-   "id": 6177,
-   "title": "Schönböckener Straße 82-86",
-   "status": "aktuell",
-   "plz": "23556",
-   "teil": "St. Lorenz-Nord",
-   "dates": "16.11.2026 bis 18.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.86975,
-   "lng": 10.64611
-  },
-  {
    "id": 3887,
    "title": "Schützenstraße, Töpferweg",
    "status": "aktuell",
@@ -751,28 +575,6 @@
    "lng": 10.66742
   },
   {
-   "id": 6264,
-   "title": "Strandweg (zw. Backbord und Strandredder)",
-   "status": "aktuell",
-   "plz": "23570",
-   "teil": "Travemünde",
-   "dates": "14.12.2026 bis 18.12.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.96972,
-   "lng": 10.87887
-  },
-  {
-   "id": 6218,
-   "title": "Triftstraße 79",
-   "status": "aktuell",
-   "plz": "23554",
-   "teil": "St. Lorenz-Nord",
-   "dates": "27.11.2026 bis 18.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.88888,
-   "lng": 10.67862
-  },
-  {
    "id": 6270,
    "title": "Vogteistraße 7",
    "status": "geplant",
@@ -782,17 +584,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.43892,
    "lng": 10.0033
-  },
-  {
-   "id": 6244,
-   "title": "Voßwinkel",
-   "status": "aktuell",
-   "plz": "23560",
-   "teil": "St. Jürgen",
-   "dates": "16.11.2026 bis 18.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.83655,
-   "lng": 10.6764
   },
   {
    "id": 6223,
@@ -826,17 +617,6 @@
    "wirkung": "Sperrung der Straße",
    "lat": 53.8466,
    "lng": 10.7206
-  },
-  {
-   "id": 6049,
-   "title": "Weidekamp, Güterschlag und Am Neuhof",
-   "status": "aktuell",
-   "plz": "23558",
-   "teil": "St. Lorenz-Nord",
-   "dates": "12.10.2026 bis 18.12.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.86395,
-   "lng": 10.65577
   },
   {
    "id": 6246,

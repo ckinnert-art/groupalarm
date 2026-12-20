@@ -39,6 +39,12 @@
   {
    "datum": "15.12.2026",
    "zeit": "13:05",
+   "wehr": "FF Groß Steinrade",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "15.12.2026",
+   "zeit": "13:05",
    "wehr": "LZG",
    "art": "Hilfeleistungseinsatz"
   },
@@ -136,12 +142,6 @@
    "datum": "07.12.2026",
    "zeit": "10:29",
    "wehr": "FF Padelügge Buntekuh",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "07.12.2026",
-   "zeit": "10:11",
-   "wehr": "FF Ivendorf",
    "art": "Brandeinsatz"
   }
  ],
@@ -297,5 +297,5 @@
    "ort": ""
   }
  ],
- "stand": "2026-12-19T14:42:33+00:00"
+ "stand": "2026-12-20T20:07:02+00:00"
 }

@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T22:47:32+00:00",
+ "stand": "2026-12-21T01:58:45+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -135,17 +135,6 @@
    "lng": 10.71798
   },
   {
-   "id": 4293,
-   "title": "Charlottenstraße 24",
-   "status": "aktuell",
-   "plz": "23560",
-   "teil": "St. Jürgen",
-   "dates": "30.4.2026 bis 20.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.85504,
-   "lng": 10.68578
-  },
-  {
    "id": 6106,
    "title": "Dieselstraße",
    "status": "aktuell",
@@ -199,17 +188,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.82288,
    "lng": 10.73875
-  },
-  {
-   "id": 6202,
-   "title": "Falkenstraße _ An der Falkenwiese",
-   "status": "aktuell",
-   "plz": "23564",
-   "teil": "St. Jürgen",
-   "dates": "16.11.2026 bis 20.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.86594,
-   "lng": 10.69848
   },
   {
    "id": 5953,
@@ -276,17 +254,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.87286,
    "lng": 10.67654
-  },
-  {
-   "id": 6065,
-   "title": "Kieperhorst, Auf dem Ruhm",
-   "status": "aktuell",
-   "plz": "23560",
-   "teil": "St. Jürgen",
-   "dates": "19.10.2026 bis 20.12.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.83925,
-   "lng": 10.67708
   },
   {
    "id": 6224,
@@ -555,7 +522,7 @@
   {
    "id": 6276,
    "title": "Schützenstraße, Töpferweg",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23558",
    "teil": "St. Lorenz-Süd",
    "dates": "21.12.2026 bis 26.3.2027",
@@ -566,13 +533,24 @@
   {
    "id": 6270,
    "title": "Vogteistraße 7",
-   "status": "geplant",
+   "status": "aktuell",
    "plz": "23570",
    "teil": "Travemünde",
    "dates": "21.12.2026 bis 21.12.2026",
    "wirkung": "Fahrbahnverengung",
    "lat": 53.43892,
    "lng": 10.0033
+  },
+  {
+   "id": 6266,
+   "title": "Vorrader Straße",
+   "status": "geplant",
+   "plz": "23560",
+   "teil": "St. Jürgen",
+   "dates": "4.1.2027 bis 31.1.2027",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.83457,
+   "lng": 10.67666
   },
   {
    "id": 6223,

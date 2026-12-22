@@ -37,6 +37,12 @@
    "art": "Brandeinsatz"
   },
   {
+   "datum": "16.12.2026",
+   "zeit": "08:30",
+   "wehr": "FF Vorwerk",
+   "art": "Brandeinsatz"
+  },
+  {
    "datum": "15.12.2026",
    "zeit": "14:20",
    "wehr": "FF Padelügge Buntekuh",
@@ -136,12 +142,6 @@
    "datum": "11.12.2026",
    "zeit": "20:26",
    "wehr": "FF Dummersdorf",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "10.12.2026",
-   "zeit": "15:40",
-   "wehr": "IuK",
    "art": "Brandeinsatz"
   }
  ],
@@ -297,5 +297,5 @@
    "ort": ""
   }
  ],
- "stand": "2026-12-21T19:29:59+00:00"
+ "stand": "2026-12-22T08:38:56+00:00"
 }

@@ -1,6 +1,18 @@
 {
  "einsaetze": [
   {
+   "datum": "22.12.2026",
+   "zeit": "13:41",
+   "wehr": "FF Wulfsdorf-Vorrade",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "21.12.2026",
+   "zeit": "23:48",
+   "wehr": "FF Israelsdorf",
+   "art": "Brandeinsatz"
+  },
+  {
    "datum": "21.12.2026",
    "zeit": "23:48",
    "wehr": "LZG",
@@ -91,6 +103,12 @@
    "art": "Hilfeleistungseinsatz"
   },
   {
+   "datum": "15.12.2026",
+   "zeit": "13:05",
+   "wehr": "FF Israelsdorf",
+   "art": "Hilfeleistungseinsatz"
+  },
+  {
    "datum": "14.12.2026",
    "zeit": "13:40",
    "wehr": "FF Moisling",
@@ -125,24 +143,6 @@
    "zeit": "03:56",
    "wehr": "FF Vorwerk",
    "art": "Hilfeleistungseinsatz"
-  },
-  {
-   "datum": "12.12.2026",
-   "zeit": "14:42",
-   "wehr": "FF Schlutup",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "12.12.2026",
-   "zeit": "14:42",
-   "wehr": "FF Israelsdorf",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "12.12.2026",
-   "zeit": "00:49",
-   "wehr": "FF Vorwerk",
-   "art": "Brandeinsatz"
   }
  ],
  "veranstaltungen": [
@@ -297,5 +297,5 @@
    "ort": ""
   }
  ],
- "stand": "2026-12-22T16:13:04+00:00"
+ "stand": "2026-12-22T21:30:05+00:00"
 }

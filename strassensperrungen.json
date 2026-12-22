@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T07:55:17+00:00",
+ "stand": "2026-12-22T15:48:28+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -234,6 +234,17 @@
    "lng": 10.8487
   },
   {
+   "id": 6256,
+   "title": "Josephstraße 4 - 10",
+   "status": "aktuell",
+   "plz": "23569",
+   "teil": "Kücknitz",
+   "dates": "7.12.2026 bis 22.1.2027",
+   "wirkung": "Vollsperrung",
+   "lat": 53.91199,
+   "lng": 10.80588
+  },
+  {
    "id": 6081,
    "title": "Kalkbrennerstraße",
    "status": "aktuell",
@@ -309,6 +320,28 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.82157,
    "lng": 10.65379
+  },
+  {
+   "id": 6279,
+   "title": "Lauer Weg / Selmsdorfer Weg / Schönberger Weg",
+   "status": "geplant",
+   "plz": "23568",
+   "teil": "St. Gertrud",
+   "dates": "5.1.2027 bis 11.6.2027",
+   "wirkung": "Vollsperrung",
+   "lat": 53.88105,
+   "lng": 10.80081
+  },
+  {
+   "id": 6241,
+   "title": "Lindwurmstraße und Am Krautacker",
+   "status": "aktuell",
+   "plz": "23570",
+   "teil": "Travemünde",
+   "dates": "2.12.2026 bis 14.1.2027",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.95684,
+   "lng": 10.84524
   },
   {
    "id": 4319,

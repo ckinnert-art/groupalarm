@@ -1,6 +1,12 @@
 {
  "einsaetze": [
   {
+   "datum": "21.12.2026",
+   "zeit": "23:48",
+   "wehr": "LZG",
+   "art": "Brandeinsatz"
+  },
+  {
    "datum": "19.12.2026",
    "zeit": "17:21",
    "wehr": "FF Wulfsdorf-Vorrade",
@@ -136,12 +142,6 @@
    "datum": "12.12.2026",
    "zeit": "00:49",
    "wehr": "FF Vorwerk",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "11.12.2026",
-   "zeit": "20:26",
-   "wehr": "FF Dummersdorf",
    "art": "Brandeinsatz"
   }
  ],
@@ -297,5 +297,5 @@
    "ort": ""
   }
  ],
- "stand": "2026-12-22T08:38:56+00:00"
+ "stand": "2026-12-22T16:13:04+00:00"
 }

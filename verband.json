@@ -177,6 +177,12 @@
    "ort": ""
   },
   {
+   "datum": "20.02.2027",
+   "zeit": "",
+   "name": "ABC Grundlehrgang",
+   "ort": ""
+  },
+  {
    "datum": "27.02.2027",
    "zeit": "",
    "name": "Stadtjugendfeuerwehrversammlung",
@@ -189,9 +195,27 @@
    "ort": ""
   },
   {
+   "datum": "09.03.2027",
+   "zeit": "",
+   "name": "Fortbildung Führungskräfte",
+   "ort": ""
+  },
+  {
    "datum": "19.03.2027",
    "zeit": "",
    "name": "Jugendgruppenleitung",
+   "ort": ""
+  },
+  {
+   "datum": "06.04.2027",
+   "zeit": "",
+   "name": "Truppmann 1 Teil A",
+   "ort": ""
+  },
+  {
+   "datum": "17.04.2027",
+   "zeit": "",
+   "name": "Truppmann 1 Teil B",
    "ort": ""
   },
   {
@@ -213,9 +237,33 @@
    "ort": ""
   },
   {
+   "datum": "29.05.2027",
+   "zeit": "08:00",
+   "name": "Türöffnungsseminar",
+   "ort": "Gerätehaus Schlutup"
+  },
+  {
    "datum": "31.05.2027",
    "zeit": "",
    "name": "Kreisausbildertreffen",
+   "ort": ""
+  },
+  {
+   "datum": "01.06.2027",
+   "zeit": "",
+   "name": "Fortbildung Sicherheitsbeauftragte",
+   "ort": ""
+  },
+  {
+   "datum": "05.06.2027",
+   "zeit": "",
+   "name": "Truppmann 2 Lehrgang",
+   "ort": ""
+  },
+  {
+   "datum": "12.06.2027",
+   "zeit": "",
+   "name": "Fortbildung Atemschutz (Modul 2)",
    "ort": ""
   },
   {
@@ -237,6 +285,12 @@
    "ort": "Moisling"
   },
   {
+   "datum": "13.08.2027",
+   "zeit": "",
+   "name": "Technische Hilfeleistung 1",
+   "ort": ""
+  },
+  {
    "datum": "28.08.2027",
    "zeit": "",
    "name": "Aktionstag Hansapark JF",
@@ -255,15 +309,45 @@
    "ort": ""
   },
   {
+   "datum": "07.09.2027",
+   "zeit": "",
+   "name": "Truppmann 1 Teil A",
+   "ort": ""
+  },
+  {
    "datum": "13.09.2027",
    "zeit": "",
    "name": "Jugendwarteausschusssitzung",
    "ort": "Israelsdorf"
   },
   {
+   "datum": "18.09.2027",
+   "zeit": "",
+   "name": "Technische Hilfe und Brandbekämpfung in Bahnanlagen 1",
+   "ort": ""
+  },
+  {
+   "datum": "18.09.2027",
+   "zeit": "",
+   "name": "Truppmann 1 Teil B",
+   "ort": ""
+  },
+  {
    "datum": "21.09.2027",
    "zeit": "",
    "name": "Lehrgangsleiter Arbeitstagung",
+   "ort": ""
+  },
+  {
+   "datum": "16.10.2027",
+   "zeit": "",
+   "name": "Technische Hilfeleistung 2",
+   "ort": ""
+  },
+  {
+   "datum": "23.10.2027",
+   "zeit": "",
+   "name": "Motorsägenführer Lehrgang",
    "ort": ""
   },
   {
@@ -279,6 +363,12 @@
    "ort": ""
   },
   {
+   "datum": "09.11.2027",
+   "zeit": "",
+   "name": "Fortbildung Führungskräfte",
+   "ort": ""
+  },
+  {
    "datum": "13.11.2027",
    "zeit": "",
    "name": "Nachtwanderung der Jugendfeuerwehren",
@@ -291,11 +381,17 @@
    "ort": "Wulfsdorf-Vorrade"
   },
   {
+   "datum": "20.11.2027",
+   "zeit": "",
+   "name": "Truppführer Lehrgang",
+   "ort": ""
+  },
+  {
    "datum": "22.11.2027",
    "zeit": "19:00",
    "name": "WF-Dienstbesprechung",
    "ort": ""
   }
  ],
- "stand": "2026-12-22T21:30:05+00:00"
+ "stand": "2026-12-23T15:38:09+00:00"
 }

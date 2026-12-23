@@ -8,6 +8,12 @@
   },
   {
    "datum": "21.12.2026",
+   "zeit": "23:50",
+   "wehr": "FF Schlutup",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "21.12.2026",
    "zeit": "23:48",
    "wehr": "FF Israelsdorf",
    "art": "Brandeinsatz"
@@ -16,6 +22,12 @@
    "datum": "21.12.2026",
    "zeit": "23:48",
    "wehr": "LZG",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "20.12.2026",
+   "zeit": "09:27",
+   "wehr": "FF Schlutup",
    "art": "Brandeinsatz"
   },
   {
@@ -130,18 +142,6 @@
    "datum": "14.12.2026",
    "zeit": "11:54",
    "wehr": "FF Padelügge Buntekuh",
-   "art": "Hilfeleistungseinsatz"
-  },
-  {
-   "datum": "14.12.2026",
-   "zeit": "07:26",
-   "wehr": "FF Büssau",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "14.12.2026",
-   "zeit": "03:56",
-   "wehr": "FF Vorwerk",
    "art": "Hilfeleistungseinsatz"
   }
  ],
@@ -393,5 +393,5 @@
    "ort": ""
   }
  ],
- "stand": "2026-12-23T15:38:09+00:00"
+ "stand": "2026-12-23T20:55:08+00:00"
 }

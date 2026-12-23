@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T15:48:28+00:00",
+ "stand": "2026-12-23T01:42:44+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -23,17 +23,6 @@
    "wirkung": "Vollsperrung",
    "lat": 53.88265,
    "lng": 10.65154
-  },
-  {
-   "id": 6225,
-   "title": "An den Schießständen",
-   "status": "aktuell",
-   "plz": "23566",
-   "teil": "St. Gertrud",
-   "dates": "30.11.2026 bis 22.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.84883,
-   "lng": 10.74393
   },
   {
    "id": 6090,
@@ -201,17 +190,6 @@
    "lng": 10.64899
   },
   {
-   "id": 5905,
-   "title": "Holzweg",
-   "status": "aktuell",
-   "plz": "23569",
-   "teil": "Kücknitz",
-   "dates": "10.8.2026 bis 22.12.2026",
-   "wirkung": "Es handelt sich um eine Wanderbaustelle. Es kann zu einer Fahrbahnverengung kommen.",
-   "lat": 53.92457,
-   "lng": 10.78758
-  },
-  {
    "id": 6248,
    "title": "Im Brunskroog / Waldhusener Weg /Travemünder Landstraße bis Einmündung Kirchplatz",
    "status": "aktuell",
@@ -265,17 +243,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.87286,
    "lng": 10.67654
-  },
-  {
-   "id": 6224,
-   "title": "Kirschenallee",
-   "status": "aktuell",
-   "plz": "23566",
-   "teil": "St. Gertrud",
-   "dates": "30.11.2026 bis 22.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.87057,
-   "lng": 10.74854
   },
   {
    "id": 6156,
@@ -465,17 +432,6 @@
    "lng": 10.7085
   },
   {
-   "id": 6185,
-   "title": "Ratzeburger Allee, Fahlenkampsweg, Kahlhorststraße",
-   "status": "aktuell",
-   "plz": "23562",
-   "teil": "St. Jürgen",
-   "dates": "30.11.2026 bis 22.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.85331,
-   "lng": 10.71225
-  },
-  {
    "id": 6259,
    "title": "Redderkoppel / Vorderste Fichteln",
    "status": "aktuell",
@@ -485,17 +441,6 @@
    "wirkung": "Vollsperrung",
    "lat": 53.9119,
    "lng": 10.80813
-  },
-  {
-   "id": 6226,
-   "title": "Schlutuper Straße",
-   "status": "aktuell",
-   "plz": "23566",
-   "teil": "St. Gertrud",
-   "dates": "30.11.2026 bis 22.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.86862,
-   "lng": 10.73478
   },
   {
    "id": 6251,
@@ -573,17 +518,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.83457,
    "lng": 10.67666
-  },
-  {
-   "id": 6223,
-   "title": "Waldhusener Weg",
-   "status": "aktuell",
-   "plz": "23569",
-   "teil": "Kücknitz",
-   "dates": "30.11.2026 bis 22.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.91706,
-   "lng": 10.79013
   },
   {
    "id": 1576,

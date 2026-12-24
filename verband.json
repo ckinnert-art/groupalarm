@@ -98,6 +98,12 @@
   },
   {
    "datum": "15.12.2026",
+   "zeit": "13:06",
+   "wehr": "FF Dummersdorf",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "15.12.2026",
    "zeit": "13:05",
    "wehr": "FF Siems",
    "art": "Brandeinsatz"
@@ -137,12 +143,6 @@
    "zeit": "13:40",
    "wehr": "FF Genin",
    "art": "Brandeinsatz"
-  },
-  {
-   "datum": "14.12.2026",
-   "zeit": "11:54",
-   "wehr": "FF Padelügge Buntekuh",
-   "art": "Hilfeleistungseinsatz"
   }
  ],
  "veranstaltungen": [
@@ -393,5 +393,5 @@
    "ort": ""
   }
  ],
- "stand": "2026-12-23T20:55:08+00:00"
+ "stand": "2026-12-24T15:03:05+00:00"
 }

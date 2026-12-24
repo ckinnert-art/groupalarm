@@ -1,6 +1,12 @@
 {
  "einsaetze": [
   {
+   "datum": "24.12.2026",
+   "zeit": "16:48",
+   "wehr": "FF Padelügge Buntekuh",
+   "art": "Brandeinsatz"
+  },
+  {
    "datum": "22.12.2026",
    "zeit": "13:41",
    "wehr": "FF Wulfsdorf-Vorrade",
@@ -136,12 +142,6 @@
    "datum": "14.12.2026",
    "zeit": "13:40",
    "wehr": "FF Krummesse",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "14.12.2026",
-   "zeit": "13:40",
-   "wehr": "FF Genin",
    "art": "Brandeinsatz"
   }
  ],
@@ -393,5 +393,5 @@
    "ort": ""
   }
  ],
- "stand": "2026-12-24T15:03:05+00:00"
+ "stand": "2026-12-24T20:40:23+00:00"
 }

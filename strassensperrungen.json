@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23T16:30:02+00:00",
+ "stand": "2026-12-24T01:50:11+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -12,17 +12,6 @@
    "wirkung": "Vollsperrung im Baubereich",
    "lat": 53.86966,
    "lng": 10.68208
-  },
-  {
-   "id": 6221,
-   "title": "Am Am Stadtrand 5-21",
-   "status": "aktuell",
-   "plz": "Lübeck",
-   "teil": "St. Lorenz-Nord",
-   "dates": "23.11.2026 bis 23.12.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.88265,
-   "lng": 10.65154
   },
   {
    "id": 6090,
@@ -56,17 +45,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.8649,
    "lng": 10.6911
-  },
-  {
-   "id": 6265,
-   "title": "Baltische Allee",
-   "status": "aktuell",
-   "plz": "23560",
-   "teil": "St. Jürgen",
-   "dates": "1.12.2026 bis 23.12.2026",
-   "wirkung": "Fahrbahnverengung. Als Wanderbaustelle an mehreren Stellen.",
-   "lat": 53.83265,
-   "lng": 10.64901
   },
   {
    "id": 335,
@@ -122,17 +100,6 @@
    "wirkung": "Vollsperrung während der Arbeitszeit von 6.30 - 16.00 Uhr danach ist die Zufahrt wieder frei - Fahrbahnverengung",
    "lat": 53.87032,
    "lng": 10.71798
-  },
-  {
-   "id": 6106,
-   "title": "Dieselstraße",
-   "status": "aktuell",
-   "plz": "23566",
-   "teil": "St. Gertrud",
-   "dates": "17.10.2026 bis 23.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.85578,
-   "lng": 10.7377
   },
   {
    "id": 6129,
@@ -399,17 +366,6 @@
    "lng": 10.6392
   },
   {
-   "id": 6250,
-   "title": "Niendorfer Straße 118a",
-   "status": "aktuell",
-   "plz": "23560",
-   "teil": "Moisling",
-   "dates": "11.12.2026 bis 23.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.84016,
-   "lng": 10.63001
-  },
-  {
    "id": 6237,
    "title": "Ostpreußenring 249a - 255",
    "status": "aktuell",
@@ -452,17 +408,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.89861,
    "lng": 10.69015
-  },
-  {
-   "id": 6222,
-   "title": "Schwartauer Landstraße 28",
-   "status": "aktuell",
-   "plz": "23554",
-   "teil": "St. Lorenz-Nord",
-   "dates": "14.12.2026 bis 23.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.89019,
-   "lng": 10.68649
   },
   {
    "id": 5952,
@@ -518,28 +463,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.83457,
    "lng": 10.67666
-  },
-  {
-   "id": 1576,
-   "title": "Weberkoppel",
-   "status": "aktuell",
-   "plz": "23562",
-   "teil": "St. Jürgen",
-   "dates": "30.6.2025 bis 23.12.2026",
-   "wirkung": "Sperrung der Straße",
-   "lat": 53.8466,
-   "lng": 10.7206
-  },
-  {
-   "id": 5575,
-   "title": "Weberkoppel",
-   "status": "aktuell",
-   "plz": "23562",
-   "teil": "St. Jürgen",
-   "dates": "30.6.2025 bis 23.12.2026",
-   "wirkung": "Sperrung der Straße",
-   "lat": 53.8466,
-   "lng": 10.7206
   },
   {
    "id": 6246,

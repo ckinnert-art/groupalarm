@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24T16:23:51+00:00",
+ "stand": "2026-12-25T01:44:20+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -12,17 +12,6 @@
    "wirkung": "Vollsperrung im Baubereich",
    "lat": 53.86966,
    "lng": 10.68208
-  },
-  {
-   "id": 6090,
-   "title": "An der Falkenwiese",
-   "status": "aktuell",
-   "plz": "23564",
-   "teil": "St. Jürgen",
-   "dates": "1.12.2026 bis 24.12.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.86896,
-   "lng": 10.70149
   },
   {
    "id": 6252,

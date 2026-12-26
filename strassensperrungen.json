@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T16:29:08+00:00",
+ "stand": "2026-12-26T01:43:13+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -289,17 +289,6 @@
    "lng": 10.68495
   },
   {
-   "id": 6219,
-   "title": "Moislinger Berg",
-   "status": "aktuell",
-   "plz": "23560",
-   "teil": "Moisling",
-   "dates": "7.12.2026 bis 25.12.2026",
-   "wirkung": "Fahrbahnverengung. Arbeiten von 9.00 Uhr- 14.30 Uhr.",
-   "lat": 53.84489,
-   "lng": 10.64237
-  },
-  {
    "id": 6215,
    "title": "Morkerkestraße",
    "status": "aktuell",
@@ -388,17 +377,6 @@
    "lng": 10.80813
   },
   {
-   "id": 6251,
-   "title": "Schwartauer Landstraße 20",
-   "status": "aktuell",
-   "plz": "23554",
-   "teil": "St. Lorenz-Nord",
-   "dates": "14.12.2026 bis 25.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.89861,
-   "lng": 10.69015
-  },
-  {
    "id": 5952,
    "title": "Schäferkamp 3 - 11",
    "status": "aktuell",
@@ -421,17 +399,6 @@
    "lng": 10.73262
   },
   {
-   "id": 3887,
-   "title": "Schützenstraße, Töpferweg",
-   "status": "aktuell",
-   "plz": "23558",
-   "teil": "St. Lorenz-Süd",
-   "dates": "4.5.2026 bis 25.12.2026",
-   "wirkung": "Vollsperrung - Umleitung ausgeschildert",
-   "lat": 53.8627,
-   "lng": 10.6636
-  },
-  {
    "id": 6276,
    "title": "Schützenstraße, Töpferweg",
    "status": "aktuell",
@@ -452,17 +419,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.83457,
    "lng": 10.67666
-  },
-  {
-   "id": 6246,
-   "title": "Wiesengrund 29",
-   "status": "aktuell",
-   "plz": "23562",
-   "teil": "St. Jürgen",
-   "dates": "8.12.2026 bis 25.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.83224,
-   "lng": 10.72434
   },
   {
    "id": 5979,

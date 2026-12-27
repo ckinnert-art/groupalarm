@@ -1,6 +1,12 @@
 {
  "einsaetze": [
   {
+   "datum": "26.12.2026",
+   "zeit": "22:19",
+   "wehr": "FF Büssau",
+   "art": "Brandeinsatz"
+  },
+  {
    "datum": "25.12.2026",
    "zeit": "21:52",
    "wehr": "FF Moisling",
@@ -136,12 +142,6 @@
    "datum": "15.12.2026",
    "zeit": "13:05",
    "wehr": "LZG",
-   "art": "Hilfeleistungseinsatz"
-  },
-  {
-   "datum": "15.12.2026",
-   "zeit": "13:05",
-   "wehr": "FF Israelsdorf",
    "art": "Hilfeleistungseinsatz"
   }
  ],
@@ -393,5 +393,5 @@
    "ort": ""
   }
  ],
- "stand": "2026-12-26T13:47:13+00:00"
+ "stand": "2026-12-27T15:35:58+00:00"
 }

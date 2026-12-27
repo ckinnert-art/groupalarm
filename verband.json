@@ -1,6 +1,12 @@
 {
  "einsaetze": [
   {
+   "datum": "27.12.2026",
+   "zeit": "14:35",
+   "wehr": "FF Travemünde",
+   "art": "Hilfeleistungseinsatz"
+  },
+  {
    "datum": "26.12.2026",
    "zeit": "22:19",
    "wehr": "FF Büssau",
@@ -49,6 +55,12 @@
    "art": "Brandeinsatz"
   },
   {
+   "datum": "21.12.2026",
+   "zeit": "23:24",
+   "wehr": "FF Schönböcken",
+   "art": "Brandeinsatz"
+  },
+  {
    "datum": "20.12.2026",
    "zeit": "09:27",
    "wehr": "FF Schlutup",
@@ -92,8 +104,20 @@
   },
   {
    "datum": "16.12.2026",
+   "zeit": "22:27",
+   "wehr": "FF Travemünde",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "16.12.2026",
    "zeit": "08:30",
    "wehr": "FF Vorwerk",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "15.12.2026",
+   "zeit": "14:20",
+   "wehr": "FF Schönböcken",
    "art": "Brandeinsatz"
   },
   {
@@ -119,30 +143,6 @@
    "zeit": "13:08",
    "wehr": "FF Travemünde",
    "art": "Brandeinsatz"
-  },
-  {
-   "datum": "15.12.2026",
-   "zeit": "13:06",
-   "wehr": "FF Dummersdorf",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "15.12.2026",
-   "zeit": "13:05",
-   "wehr": "FF Siems",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "15.12.2026",
-   "zeit": "13:05",
-   "wehr": "FF Groß Steinrade",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "15.12.2026",
-   "zeit": "13:05",
-   "wehr": "LZG",
-   "art": "Hilfeleistungseinsatz"
   }
  ],
  "veranstaltungen": [
@@ -393,5 +393,5 @@
    "ort": ""
   }
  ],
- "stand": "2026-12-27T15:35:58+00:00"
+ "stand": "2026-12-27T20:06:49+00:00"
 }

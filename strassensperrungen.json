@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-27T16:56:33+00:00",
+ "stand": "2026-12-28T01:39:13+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -12,6 +12,17 @@
    "wirkung": "Vollsperrung im Baubereich",
    "lat": 53.86966,
    "lng": 10.68208
+  },
+  {
+   "id": 6278,
+   "title": "Am Hang 16-22",
+   "status": "geplant",
+   "plz": "23558",
+   "teil": "Buntekuh",
+   "dates": "11.1.2027 bis 30.6.2027",
+   "wirkung": "Vollsperrung - Einfahrt zur BE-Fläche",
+   "lat": 53.84673,
+   "lng": 10.65555
   },
   {
    "id": 6252,
@@ -210,6 +221,17 @@
    "wirkung": "Vollsperrung",
    "lat": 53.87326,
    "lng": 10.68885
+  },
+  {
+   "id": 6262,
+   "title": "Kronsforder Allee 130 - 135",
+   "status": "geplant",
+   "plz": "23560",
+   "teil": "St. Jürgen",
+   "dates": "11.1.2027 bis 22.1.2027",
+   "wirkung": "Halbseitige Sperrung",
+   "lat": 53.84087,
+   "lng": 10.67737
   },
   {
    "id": 6047,

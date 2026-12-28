@@ -1,6 +1,18 @@
 {
  "einsaetze": [
   {
+   "datum": "28.12.2026",
+   "zeit": "12:58",
+   "wehr": "FF Büssau",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "28.12.2026",
+   "zeit": "10:32",
+   "wehr": "FF Büssau",
+   "art": "Brandeinsatz"
+  },
+  {
    "datum": "27.12.2026",
    "zeit": "14:35",
    "wehr": "FF Travemünde",
@@ -130,18 +142,6 @@
    "datum": "15.12.2026",
    "zeit": "13:22",
    "wehr": "FF Padelügge Buntekuh",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "15.12.2026",
-   "zeit": "13:09",
-   "wehr": "FF Schlutup",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "15.12.2026",
-   "zeit": "13:08",
-   "wehr": "FF Travemünde",
    "art": "Brandeinsatz"
   }
  ],
@@ -393,5 +393,5 @@
    "ort": ""
   }
  ],
- "stand": "2026-12-27T20:06:49+00:00"
+ "stand": "2026-12-28T14:52:38+00:00"
 }

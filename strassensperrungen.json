@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-28T20:45:32+00:00",
+ "stand": "2026-12-29T03:37:46+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -100,6 +100,17 @@
    "wirkung": "Vollsperrung während der Arbeitszeit von 6.30 - 16.00 Uhr danach ist die Zufahrt wieder frei - Fahrbahnverengung",
    "lat": 53.87032,
    "lng": 10.71798
+  },
+  {
+   "id": 6273,
+   "title": "Dornbreite 112",
+   "status": "geplant",
+   "plz": "23556",
+   "teil": "St. Lorenz-Nord",
+   "dates": "12.1.2027 bis 29.1.2027",
+   "wirkung": "Fahrbahnverengung",
+   "lat": 53.87527,
+   "lng": 10.6357
   },
   {
    "id": 6129,

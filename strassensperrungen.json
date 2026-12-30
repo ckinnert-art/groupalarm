@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T20:25:32+00:00",
+ "stand": "2026-12-30T01:33:14+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -67,17 +67,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.86666,
    "lng": 10.6554
-  },
-  {
-   "id": 6188,
-   "title": "Borstelweg 21",
-   "status": "aktuell",
-   "plz": "23569",
-   "teil": "Kücknitz",
-   "dates": "16.11.2026 bis 29.12.2026",
-   "wirkung": "Zufahrten zur Tankstelle gesperrt",
-   "lat": 53.9122,
-   "lng": 10.79269
   },
   {
    "id": 4032,
@@ -243,17 +232,6 @@
    "wirkung": "Halbseitige Sperrung",
    "lat": 53.84087,
    "lng": 10.67737
-  },
-  {
-   "id": 6047,
-   "title": "Kumulusstraße 7",
-   "status": "aktuell",
-   "plz": "23570",
-   "teil": "Travemünde",
-   "dates": "25.9.2026 bis 29.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.95844,
-   "lng": 10.85283
   },
   {
    "id": 4282,

@@ -39,6 +39,12 @@
   {
    "datum": "24.12.2026",
    "zeit": "16:48",
+   "wehr": "FF Israelsdorf",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "24.12.2026",
+   "zeit": "16:48",
    "wehr": "FF Padelügge Buntekuh",
    "art": "Brandeinsatz"
   },
@@ -135,12 +141,6 @@
   {
    "datum": "15.12.2026",
    "zeit": "14:20",
-   "wehr": "FF Padelügge Buntekuh",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "15.12.2026",
-   "zeit": "13:22",
    "wehr": "FF Padelügge Buntekuh",
    "art": "Brandeinsatz"
   }
@@ -393,5 +393,5 @@
    "ort": ""
   }
  ],
- "stand": "2026-12-28T14:52:38+00:00"
+ "stand": "2026-12-30T02:43:33+00:00"
 }

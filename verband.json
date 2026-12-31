@@ -1,6 +1,18 @@
 {
  "einsaetze": [
   {
+   "datum": "29.12.2026",
+   "zeit": "15:31",
+   "wehr": "FF Schönböcken",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "29.12.2026",
+   "zeit": "15:30",
+   "wehr": "FF Padelügge Buntekuh",
+   "art": "Brandeinsatz"
+  },
+  {
    "datum": "28.12.2026",
    "zeit": "12:58",
    "wehr": "FF Büssau",
@@ -45,6 +57,12 @@
   {
    "datum": "24.12.2026",
    "zeit": "16:48",
+   "wehr": "FF Innenstadt",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "24.12.2026",
+   "zeit": "16:48",
    "wehr": "FF Padelügge Buntekuh",
    "art": "Brandeinsatz"
   },
@@ -58,6 +76,12 @@
    "datum": "21.12.2026",
    "zeit": "23:50",
    "wehr": "FF Schlutup",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "21.12.2026",
+   "zeit": "23:48",
+   "wehr": "FF Innenstadt",
    "art": "Brandeinsatz"
   },
   {
@@ -118,30 +142,6 @@
    "datum": "17.12.2026",
    "zeit": "23:00",
    "wehr": "FF Wulfsdorf-Vorrade",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "16.12.2026",
-   "zeit": "22:27",
-   "wehr": "FF Travemünde",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "16.12.2026",
-   "zeit": "08:30",
-   "wehr": "FF Vorwerk",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "15.12.2026",
-   "zeit": "14:20",
-   "wehr": "FF Schönböcken",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "15.12.2026",
-   "zeit": "14:20",
-   "wehr": "FF Padelügge Buntekuh",
    "art": "Brandeinsatz"
   }
  ],
@@ -393,5 +393,5 @@
    "ort": ""
   }
  ],
- "stand": "2026-12-30T02:43:33+00:00"
+ "stand": "2026-12-31T18:57:33+00:00"
 }

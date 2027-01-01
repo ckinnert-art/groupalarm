@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-31T18:37:57+00:00",
+ "stand": "2027-01-01T00:20:57+00:00",
  "quelle": "https://www.luebeck.de/de/rathaus/verwaltung/stadtgruen-und-verkehr/baustelleninfo/baustelleninfo",
  "baustellen": [
   {
@@ -34,17 +34,6 @@
    "wirkung": "Bahnübergang gesperrt",
    "lat": 53.83156,
    "lng": 10.57808
-  },
-  {
-   "id": 4220,
-   "title": "Balauerfohr",
-   "status": "aktuell",
-   "plz": "23552",
-   "teil": "Innenstadt",
-   "dates": "31.3.2026 bis 31.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.8649,
-   "lng": 10.6911
   },
   {
    "id": 335,
@@ -245,17 +234,6 @@
    "lng": 10.6996
   },
   {
-   "id": 6166,
-   "title": "Langensahl",
-   "status": "aktuell",
-   "plz": "23560",
-   "teil": "St. Jürgen",
-   "dates": "16.11.2026 bis 31.12.2026",
-   "wirkung": "Fahrbahnverengung",
-   "lat": 53.82157,
-   "lng": 10.65379
-  },
-  {
    "id": 6279,
    "title": "Lauer Weg / Selmsdorfer Weg / Schönberger Weg",
    "status": "geplant",
@@ -298,17 +276,6 @@
    "wirkung": "Fahrbahnverengung",
    "lat": 53.86828,
    "lng": 10.68495
-  },
-  {
-   "id": 6215,
-   "title": "Morkerkestraße",
-   "status": "aktuell",
-   "plz": "23564",
-   "teil": "St. Jürgen",
-   "dates": "9.11.2026 bis 31.12.2026",
-   "wirkung": "Vollsperrung",
-   "lat": 53.86754,
-   "lng": 10.7012
   },
   {
    "id": 6146,

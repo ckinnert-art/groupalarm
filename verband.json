@@ -1,6 +1,18 @@
 {
  "einsaetze": [
   {
+   "datum": "01.01.2027",
+   "zeit": "00:53",
+   "wehr": "FF Vorwerk",
+   "art": "Brandeinsatz"
+  },
+  {
+   "datum": "31.12.2026",
+   "zeit": "23:54",
+   "wehr": "FF Vorwerk",
+   "art": "Brandeinsatz"
+  },
+  {
    "datum": "31.12.2026",
    "zeit": "21:09",
    "wehr": "FF Vorwerk",
@@ -130,18 +142,6 @@
    "datum": "20.12.2026",
    "zeit": "09:27",
    "wehr": "FF Schlutup",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "19.12.2026",
-   "zeit": "17:21",
-   "wehr": "FF Wulfsdorf-Vorrade",
-   "art": "Brandeinsatz"
-  },
-  {
-   "datum": "19.12.2026",
-   "zeit": "17:20",
-   "wehr": "FF Büssau",
    "art": "Brandeinsatz"
   }
  ],
@@ -393,5 +393,5 @@
    "ort": ""
   }
  ],
- "stand": "2027-01-01T00:11:29+00:00"
+ "stand": "2027-01-01T06:59:05+00:00"
 }
